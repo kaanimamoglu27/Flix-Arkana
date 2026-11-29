@@ -1,0 +1,26 @@
+11-29 00:32:07.384  2199  2199 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+11-29 00:32:07.398  2199  2199 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+11-29 00:32:07.399  2199  2199 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+11-29 00:32:07.400  2199  2199 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+11-29 00:32:07.518  2199  2199 I Capacitor/Console: File:  - Line 2698 - Msg: onscript loading complete
+11-29 00:32:07.573  2199  2199 I Capacitor/Console: File:  - Line 5793 - Msg: Create CdvPurchase...
+11-29 00:32:09.106  2199  2199 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+11-29 00:32:09.107  2199  2199 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+11-29 00:32:10.354  2199  2199 W Capacitor/Console: File: https://localhost/three.min.js - Line 6 - Msg: THREE.MeshLambertMaterial: 'flatShading' is not a property of this material.
+11-29 00:32:10.906  2199  2199 W Capacitor/Console: File: https://localhost/three.min.js - Line 6 - Msg: THREE.MeshLambertMaterial: 'flatShading' is not a property of this material.
+11-29 00:32:43.192  2199  2199 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+11-29 00:32:43.197  2199  2199 I Capacitor/Console: File:  - Line 333 - Msg: {"status":"NOT_REQUIRED","isConsentFormAvailable":true,"canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+11-29 00:32:43.200  2199  2199 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+11-29 00:32:45.633  2199  2199 I Capacitor/Console: File:  - Line 2487 - Msg: deviceready has not fired after 5 seconds.
+11-29 00:32:45.633  2199  2199 I Capacitor/Console: File:  - Line 2480 - Msg: Channel not fired: onDOMContentLoaded
+11-29 00:32:48.206  2199  2199 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+11-29 00:32:48.206  2199  2199 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+11-29 00:32:48.206  2199  2199 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+11-29 00:32:51.490  2199  2199 I chromium: [INFO:CONSOLE(1117)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1117)
+11-29 00:32:52.165  2199  2199 W Capacitor/Console: File: https://localhost/native-bridge.js - Line 68 - Msg: store error [object Object]
+11-29 00:32:56.064  2199  2199 I chromium: [INFO:CONSOLE(1110)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1110)
+11-29 00:33:02.835  2199  2199 I chromium: [INFO:CONSOLE(1117)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1117)
+11-29 00:33:07.245  2199  2199 I Capacitor/Console: File:  - Line 333 - Msg: {"adUnitId":"ca-app-pub-3940256099942544/1033173712"}
+11-29 00:33:08.062  2199  2199 I chromium: [INFO:CONSOLE(478)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/5ce6e7161ac3453d7543f07da196ef3f.js?tag=addon/rewarded_video (478)
+11-29 00:33:08.065  2199  2199 I chromium: [INFO:CONSOLE(478)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/5ce6e7161ac3453d7543f07da196ef3f.js?tag=addon/rewarded_video (478)
+11-29 00:33:13.166  2199  2199 I Capacitor/Console: File:  - Line 333 - Msg: {"adUnitId":"ca-app-pub-3940256099942544/5224354917"}
