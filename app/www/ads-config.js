@@ -10,8 +10,9 @@ window.FLIX_ADS_CONFIG = {
     IOS_REWARDED: 'ca-app-pub-9939733946730095/3988213328',    // rewarded: "Reklam izle, devam et" (one revive per run)
     IOS_INTERSTITIAL: 'ca-app-pub-9939733946730095/3636326703',  // FLIX_ARKANA_Interstitial: between runs, pacing in the game (INTER in index.html)
     IOS_BANNER: '',
-    ANDROID_REWARDED: '',
-    ANDROID_INTERSTITIAL: '',
+    ANDROID_APP_ID: 'ca-app-pub-9939733946730095~9041119051',
+    ANDROID_REWARDED: 'ca-app-pub-9939733946730095/1241365135',
+    ANDROID_INTERSTITIAL: 'ca-app-pub-9939733946730095/2284139010',
     ANDROID_BANNER: ''
   },
   // Rewarded revive (optional) + an interstitial between runs (only when leaving the result screen, paced by INTER
