@@ -1,3 +1,17 @@
+# ARKANA 1.3.6: yeni müzik ve sesler, sonuç ekranı düzeltmeleri (2026-12-12)
+
+Kaynak `index.html`; uygulama dosyası `app/www/index.html` ondan `python3 app/tools/build_www.py` ile üretilir (Android iş akışları ayrıca `npm run build` ile küçültür, iOS bu dosyayı olduğu gibi paketler).
+
+- **Müzik:** v44'teki osilatör müziği ve bütün bip sesleri kalktı. Yerine FLIX SES motoru ve Arkana'ya özel set geldi (`FlixSes` + `ARK_KIT`): 11'li ölçü, arp, şarkı çanakları, çerçeve davul ve sözsüz koro. Üç parça: menü (çizgi roman, sonuç ve final ekranlarında da), savaş, patron. Savaş müziği düşman sayısı, dalga ve düşük canla büyür; patron yaşadığı sürece patron parçası çalar; kart, mola ve "Bir şans daha" ekranlarında kısılır.
+- **Efektler:** 33 efektin hepsi aynı setten. Kalabalık kavgada temiz kalması için en fazla 12 küçük ses ve ses başına en az ara korunuyor; patron, seviye, kendi yaran gibi önemli sesler bu sınıra takılmaz. Kristaller art arda toplanınca arp yukarı çıkar, yenilince ayrı bir ses var.
+- Sesler menüdeyken arka planda (Worker) hazırlanır, savaş sırasında hazırlanmaz. Reklamda ve uygulama arka plandayken ses yok. 🔊 Ses hepsini, 🎵 Müzik yalnızca müziği kapatır.
+- **Reklam:** sonuç ekranında reklam açılırken ikinci bir dokunuş, reklamın altında yeni oyun başlatıyordu; düzeltildi. "Reklam izle, devam et"e iki kez basınca iki reklam istenmiyor. Sonuç ve "Bir şans daha" düğmeleri ilk 1 saniye kilitli. Uygulama arka plandayken 8 saniyelik geri sayım durur.
+- **Mola > Ana menü** artık o oyunun altınını, elmasını ve rekorunu veriyor (önceden siliniyordu).
+- Patron Koşusu'nun ilk kartlarında "Güç -2!" yazıyordu, "Başlangıç gücü: bir kart seç!" oldu.
+- Küçük telefon (568x320): sonuç ekranındaki Ana menü / Mağaza düğmeleri ve Nasıl oynanır yazısı kesilmiyor; "Yeni kostüm" satırı okunuyor; menüde FLIX yazısı ekrandan taşmıyor.
+
+---
+
 # ARKANA: Son güncelleme ve App Store paketi (v31, 2026-10-16)
 
 **Yeni silah düzeltmesi (2026-11-18):** v44'teki efsane silahlar sadece her 5. dalganın başında geliyordu, oyuncunun gördüğü "Seviye 5! / 10! / 15!" (kahraman seviyesi, Kademe ile aynı anda) hiçbir silah getirmiyordu. Artık her 5 kahraman seviyesinde bir yeni efsane silah gelir (dalga daha öndeyse dalgaya göre, hangisi önce gelirse), atlanan olursa hepsi birden verilir. "YENİ SİLAH" yazısı kart ekranı kapanınca yeniden gösterilir, kart başlığında da yazar. Patron Koşusu'nda yine yok.
