@@ -1,1 +1,1 @@
-6341	0	UIKitApplication:com.flixtoys.arkana[7cc8][rb-legacy]
+5355	0	UIKitApplication:com.flixtoys.arkana[161f][rb-legacy]

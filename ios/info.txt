@@ -25,6 +25,11 @@
   "CFBundleInfoDictionaryVersion" => "6.0"
   "CFBundleLocalizations" => [
     0 => "tr"
+    1 => "en"
+    2 => "fr"
+    3 => "de"
+    4 => "es"
+    5 => "ar"
   ]
   "CFBundleName" => "App"
   "CFBundlePackageType" => "APPL"
