@@ -5418,7 +5418,7 @@ function cardDraw() {
     if (/^\d/.test(L[0]) && two) { cmSfx(c, L[0], 752, 290, cardFit(c, L[0], 190, 320), -0.05, '#fff', '#ffb0a0'); cmSfx(c, L[1], 758, 432, cardFit(c, L[1], 92, 330), -0.05, '#fff36b', '#ff6a1a'); }
     else { cmSfx(c, L[0], 748, num ? 228 : 268, cardFit(c, L[0], num ? 92 : 108, 350), -0.05, '#fff36b', '#ff6a1a'); if (L[1]) cmSfx(c, L[1], 758, num ? 380 : 404, cardFit(c, L[1], num ? 200 : 140, 360), -0.05, '#fff', '#ffb0a0'); } }
   const up = cardUp(W.top); c.save(); c.translate(1020, 74); c.rotate(0.03); c.font = `38px ${CFONT}`; const tw = c.measureText(up).width + 40; c.beginPath(); c.rect(-tw, 0, tw, 60); cmFill(c, '#fff', 6); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(up, -tw / 2, 33); c.restore();
-  cmBubble(c, W.say, 776, 684, 480, 520, {size: 42, maxW: 400});
+  cmBubble(c, W.say, 770, 676, 480, 520, {size: 38, maxW: 330});
   if (CARD.snap) cmCaption(c, 'Son an', 62, 1042, 260, 38);
   // numbers of the run
   const st = [[fmtN(G.kills), 'düşman'], [fmt(G.time), 'süre'], ['x' + (G.bestCombo || 0), 'kombo'], ['' + Object.keys(G.weps).length, 'silah']], bw = 236, gap = (1012 - bw * 4) / 3;
