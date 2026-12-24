@@ -1,16 +1,16 @@
 Detected file type from extension: PNG
-Note: No display specified. Defaulting to display: 67065A31-9A2B-438D-8BA0-CCB8858A03AB (screenID: 1, name: LCD)
+Note: No display specified. Defaulting to display: 77960463-8166-480D-867C-A52F59728E53 (screenID: 1, name: LCD)
 Wrote screenshot to: /Users/runner/sim-1.png
 Detected file type from extension: PNG
-Note: No display specified. Defaulting to display: 67065A31-9A2B-438D-8BA0-CCB8858A03AB (screenID: 1, name: LCD)
+Note: No display specified. Defaulting to display: 77960463-8166-480D-867C-A52F59728E53 (screenID: 1, name: LCD)
 Wrote screenshot to: /Users/runner/sim-2.png
 Detected file type from extension: PNG
-Note: No display specified. Defaulting to display: 67065A31-9A2B-438D-8BA0-CCB8858A03AB (screenID: 1, name: LCD)
+Note: No display specified. Defaulting to display: 77960463-8166-480D-867C-A52F59728E53 (screenID: 1, name: LCD)
 Wrote screenshot to: /Users/runner/sim-3.png
 Detected file type from extension: PNG
-Note: No display specified. Defaulting to display: 67065A31-9A2B-438D-8BA0-CCB8858A03AB (screenID: 1, name: LCD)
+Note: No display specified. Defaulting to display: 77960463-8166-480D-867C-A52F59728E53 (screenID: 1, name: LCD)
 Wrote screenshot to: /Users/runner/sim-4.png
--rw-r--r--@ 1 runner  staff    58373 Dec 24 10:31 /Users/runner/sim-1.png
--rw-r--r--@ 1 runner  staff  1690365 Dec 24 10:32 /Users/runner/sim-2.png
--rw-r--r--@ 1 runner  staff  1945755 Dec 24 10:33 /Users/runner/sim-3.png
--rw-r--r--@ 1 runner  staff  1961004 Dec 24 10:33 /Users/runner/sim-4.png
+-rw-r--r--@ 1 runner  staff  1710202 Dec 24 13:48 /Users/runner/sim-1.png
+-rw-r--r--@ 1 runner  staff  1913283 Dec 24 13:49 /Users/runner/sim-2.png
+-rw-r--r--@ 1 runner  staff  1913300 Dec 24 13:50 /Users/runner/sim-3.png
+-rw-r--r--@ 1 runner  staff  1923470 Dec 24 13:50 /Users/runner/sim-4.png
