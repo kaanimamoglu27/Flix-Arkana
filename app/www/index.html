@@ -5397,7 +5397,7 @@ function cardDraw() {
   // where to get it
   c.fillStyle = INK; c.fillRect(0, 1242, 1080, 108); c.fillStyle = '#ffc20e'; c.fillRect(0, 1236, 1080, 8);
   c.textBaseline = 'middle'; c.textAlign = 'left'; c.font = `62px ${CFONT}`; c.fillStyle = '#ffe14d'; c.fillText('FLIX ARKANA', 40, 1299); const nx = 40 + c.measureText('FLIX ARKANA').width + 34;
-  c.font = '600 32px Fredoka, sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'right'; const ln = 'App Store ve Google Play\'de ücretsiz', lw = c.measureText(ln).width, room = 1040 - nx; if (lw > room) c.font = `600 ${Math.floor(32 * room / lw)}px Fredoka, sans-serif`; c.fillText(ln, 1040, 1300);
+  c.font = '600 32px Fredoka, sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'right'; const ln = 'Ücretsiz oyna · flixgamestudios.com', lw = c.measureText(ln).width, room = 1040 - nx; if (lw > room) c.font = `600 ${Math.floor(32 * room / lw)}px Fredoka, sans-serif`; c.fillText(ln, 1040, 1300);
   return {cv, text: W.txt};
 }
 $('bDare').onclick = async () => {
