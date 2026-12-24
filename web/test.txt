@@ -36,7 +36,7 @@ Traceback (most recent call last):
     await self._element_channel.scrollIntoViewIfNeeded(
         timeout=self._frame._timeout(timeout)
     )
-playwright._impl._errors.TimeoutError: Locator.scroll_into_view_if_needed: Timeout 59990.787000000004ms exceeded.
+playwright._impl._errors.TimeoutError: Locator.scroll_into_view_if_needed: Timeout 59992.79300000006ms exceeded.
 Call log:
   - attempting scroll into view action
     2 × waiting for element to be stable
@@ -47,8 +47,9 @@ Call log:
       - element is not stable
     - retrying scroll into view action
       - waiting 100ms
-    48 × waiting for element to be stable
+    68 × waiting for element to be stable
        - element is not stable
      - retrying scroll into view action
        - waiting 500ms
+    - waiting for element to be stable
 
