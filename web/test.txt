@@ -1,20 +1,211 @@
+ok   s ilk oyuncuya hikaye onerisi 
+ok   s cizgi romandan sonra yuru yazisi 
+ok   s hatasiz acilis []
+ok   l ilk oyuncuya hikaye onerisi 
+ok   l cizgi romandan sonra yuru yazisi 
+ok   l hatasiz acilis []
+ok   s endless ilk 1 saniye kilitli 
+ok   s endless dugme ekranda ve 40px+ {'x': 351.59375, 'y': 46, 'width': 126.15625, 'height': 44}
+ok   s endless Tekrar dugmesinden uzak 139
+    Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   s endless paylasim 
+ok   s vazgecince sessiz 
+ok   s acilmazsa kisa mesaj 
+ok   s magazaya giderken reklam yok 
+ok   s endless hatasiz []
+ok   s hunt ilk 1 saniye kilitli 
+ok   s hunt dugme ekranda ve 40px+ {'x': 344.40625, 'y': 47, 'width': 126.15625, 'height': 44}
+ok   s hunt Tekrar dugmesinden uzak 137
+    Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
+ok   s hunt paylasim 
+ok   s hunt hatasiz []
+FAIL m endless ilk 1 saniye kilitli 
+ok   m endless dugme ekranda ve 40px+ {'x': 401.09375, 'y': 63.5, 'width': 126.15625, 'height': 44}
+ok   m endless Tekrar dugmesinden uzak 160
+    Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   m endless paylasim 
+ok   m vazgecince sessiz 
+ok   m acilmazsa kisa mesaj 
+ok   m magazaya giderken reklam yok 
+ok   m endless hatasiz []
+ok   m hunt ilk 1 saniye kilitli 
+ok   m hunt dugme ekranda ve 40px+ {'x': 393.90625, 'y': 64.5, 'width': 126.15625, 'height': 44}
+ok   m hunt Tekrar dugmesinden uzak 157
+    Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
+ok   m hunt paylasim 
+ok   m hunt hatasiz []
+ok   l endless ilk 1 saniye kilitli 
+ok   l endless dugme ekranda ve 40px+ {'x': 533.59375, 'y': 91, 'width': 126.15625, 'height': 44}
+ok   l endless Tekrar dugmesinden uzak 159
+    Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   l endless paylasim 
+ok   l vazgecince sessiz 
+ok   l acilmazsa kisa mesaj 
+ok   l magazaya giderken reklam yok 
+ok   l endless hatasiz []
+ok   l story ilk 1 saniye kilitli 
+ok   l story dugme ekranda ve 40px+ {'x': 533.59375, 'y': 91, 'width': 126.15625, 'height': 44}
+ok   l story Tekrar dugmesinden uzak 159
+    Flix Arkana hikayesinde 17. seviyeye çıktım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   l story paylasim 
+ok   l Tekrar reklam sirasinda bir reklam 
+ok   l story hatasiz []
+ok   l hell ilk 1 saniye kilitli 
+ok   l hell dugme ekranda ve 40px+ {'x': 526.40625, 'y': 92, 'width': 126.15625, 'height': 44}
+ok   l hell Tekrar dugmesinden uzak 157
+    Flix Arkana'da Cehennem modunda 8. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   l hell paylasim 
+ok   l hell hatasiz []
+ok   l boss ilk 1 saniye kilitli 
+ok   l boss dugme ekranda ve 40px+ {'x': 526.40625, 'y': 91, 'width': 126.15625, 'height': 44}
+ok   l boss Tekrar dugmesinden uzak 159
+    Flix Arkana Patron Koşusu'nda 3. patrona kadar geldim. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
+ok   l boss paylasim 
+ok   l boss hatasiz []
+ok   l hunt ilk 1 saniye kilitli 
+ok   l hunt dugme ekranda ve 40px+ {'x': 526.40625, 'y': 92, 'width': 126.15625, 'height': 44}
+ok   l hunt Tekrar dugmesinden uzak 157
+    Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
+ok   l hunt paylasim 
+ok   l hunt hatasiz []
+🎁 Paketler: altın + elmas
+1,7 kat
+🎈
+Mini Paket
+1.000 🪙 + 60 💎
+₺44,99
+2,3 kat
+🎁
+Başlangıç Paketi
+KICK + 5.000 🪙 + 150 💎
+₺129,99
+1,5 kat
+🦸
+Kahraman Paketi
+FLICK + Kardan Adam ve Ninja kostümleri + 4.000 🪙 + 300 💎
+₺219,99
+1,6 kat
+🎒
+Macera Paketi
+3 yeni harita + 8.000 🪙 + 700 💎
+₺449,99
+1,9 kat
+🌟
+Efsane Paketi
+3 Mythic kostüm + 20.000 🪙 + 1.500 💎
+₺899,99
+2 kat
+👑
+Godlike Paketi
+3 Godlike kostüm + 50.000 🪙 + 4.000 💎
+₺2199,99
+🚫 Reklamsız
+🚫
+Reklamsız + VIP
+Oyunda hiç reklam görmezsin, günlük hediye 2 katı
+₺129,99
+💎 Elmas paketleri
+💎
+80 elmas
+₺44,99
+💎
+500 elmas
+Küçük pakete göre aynı paraya %27 fazla
+₺219,99
+💠
+1.200 elmas
+Küçük pakete göre aynı paraya %49 fazla
+₺449,99
+👜
+2.600 elmas
+Küçük pakete göre aynı paraya %62 fazla
+₺899,99
+🧰
+7.000 elmas
+Küçük pakete göre aynı paraya %78 fazla
+₺2199,99
+En iyi değer
+🏆
+15.000 elmas
+Küçük pakete göre aynı paraya %87 fazla
+₺4499,99
+🪙 Altın paketleri
+🪙
+1.000 altın
+₺44,99
+💰
+6.000 altın
+Küçük pakete göre aynı paraya %22 fazla
+₺219,99
+👑
+15.000 altın
+Küçük pakete göre aynı paraya %49 fazla
+₺449,99
+En iyi değer
+🏦
+40.000 altın
+Küçük pakete göre aynı paraya %99 fazla
+₺899,99
+🔁 Elmas → Altın
+🔁
+🪙 1.000
+💎 50 karşılığı
+💎 50
+🔁
+🪙 4.400
+💎 200 karşılığı
+💎 200
+🔁
+🪙 12.000
+💎 500 karşılığı
+💎 500
+
+“Kat”: paketteki altın ve elmas, en küçük paketlerle tek tek alınsa kaç kat tutardı. Kahraman, kostüm ve haritalar bu hesaba katılmadı.
+
+Tek seferlik ödeme, abonelik yok. Ödeme App Store üzerinden yapılır. Satın alımları geri yükle
+ok   s magaza fiyati 
+ok   s geri yukle 
+ok   s sabit yuzde etiketi yok 
+ok   s en iyi deger dogru pakette 
+ok   s satin alma bir kez acilir 
+ok   s cift dokunus ikinci siparis acmaz 
+ok   s elmas geldi 
+ok   s yetersizse pakete yol 
+ok   s magaza hatasiz []
+ok   s urunsuz magazada satis yok 
 Traceback (most recent call last):
-  File "/home/runner/work/Flix-Arkana/Flix-Arkana/indirme-test/test.py", line 25, in <module>
-    pg = page(w, h, 'app/www/index.html?debug'); shot(pg, f'{n}-1-menu'); tap(pg, '#bPlay'); time.sleep(1); shot(pg, f'{n}-2-mod')
-                                                                          ~~~^^^^^^^^^^^^^^
-  File "/home/runner/work/Flix-Arkana/Flix-Arkana/indirme-test/test.py", line 21, in tap
-    e = pg.locator(sel).first; e.scroll_into_view_if_needed(); bx = e.bounding_box(); pg.touchscreen.tap(bx['x'] + bx['width'] / 2, bx['y'] + bx['height'] / 2)
-                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 13304, in scroll_into_view_if_needed
+  File "/home/runner/work/Flix-Arkana/Flix-Arkana/indirme-test/test.py", line 60, in <module>
+    tap(pg, '#shopTabs [data-t=skin]'); pg.evaluate("save.coins=0;shopDraw()"); tap(pg, '#shopGrid .it[data-a="hs:1"] .buy'); pg.wait_for_selector('#needL.on'); check(n + ' urunsuzde paket dugmesi yok', not pg.locator('#needOk').is_visible()); pg.context.close()
+                                                                                                                              ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 21637, in wait_for_selector
     self._sync(
     ~~~~~~~~~~^
-        self._impl_obj.scroll_into_view_if_needed(timeout=to_milliseconds(timeout))
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
     )
     ^
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 125, in _sync
     return task.result()
            ~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/page.py", line 464, in wait_for_selector
+    return await self._main_frame.wait_for_selector(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        selector=selector, timeout=timeout, state=state, strict=strict
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/frame.py", line 406, in wait_for_selector
+    result = await self._channel.waitForSelector(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 394, in finish
     raise e from None
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 353, in finish
@@ -23,33 +214,7 @@ Traceback (most recent call last):
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
     return await func()
            ^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/locator.py", line 779, in scroll_into_view_if_needed
-    return await self._with_element(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-    ...<2 lines>...
-    )
-    ^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/locator.py", line 175, in _with_element
-    return await task(handle, deadline - monotonic_time() if deadline else 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/element_handle.py", line 176, in scroll_into_view_if_needed
-    await self._element_channel.scrollIntoViewIfNeeded(
-        timeout=self._frame._timeout(timeout)
-    )
-playwright._impl._errors.TimeoutError: Locator.scroll_into_view_if_needed: Timeout 59992.79300000006ms exceeded.
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
 Call log:
-  - attempting scroll into view action
-    2 × waiting for element to be stable
-      - element is not stable
-    - retrying scroll into view action
-    - waiting 20ms
-    2 × waiting for element to be stable
-      - element is not stable
-    - retrying scroll into view action
-      - waiting 100ms
-    68 × waiting for element to be stable
-       - element is not stable
-     - retrying scroll into view action
-       - waiting 500ms
-    - waiting for element to be stable
+  - waiting for locator("#needL.on") to be visible
 
