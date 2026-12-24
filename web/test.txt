@@ -5,7 +5,7 @@ ok   l ilk oyuncuya hikaye onerisi
 ok   l cizgi romandan sonra yuru yazisi 
 ok   l hatasiz acilis []
     dusman 46 walker,archer,brute,zombie,bot,runner
-ok   s endless ilk 1 saniye kilitli 
+ok   s endless ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
 ok   s endless dugme ekranda ve 40px+ {'x': 351.59375, 'y': 46, 'width': 126.15625, 'height': 44}
 ok   s endless Tekrar dugmesinden uzak 139
     Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
@@ -15,7 +15,7 @@ ok   s acilmazsa kisa mesaj
 ok   s magazaya giderken reklam yok 
 ok   s endless hatasiz []
     dusman 46 walker,archer,brute,zombie,bot,runner
-ok   s hunt ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
+ok   s hunt ilk 1 saniye kilitli 
 ok   s hunt dugme ekranda ve 40px+ {'x': 344.40625, 'y': 47, 'width': 126.15625, 'height': 44}
 ok   s hunt Tekrar dugmesinden uzak 138
     Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
@@ -34,7 +34,7 @@ ok   m endless hatasiz []
     dusman 46 walker,archer,brute,zombie,bot,runner
 ok   m hunt ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
 ok   m hunt dugme ekranda ve 40px+ {'x': 393.90625, 'y': 64.5, 'width': 126.15625, 'height': 44}
-ok   m hunt Tekrar dugmesinden uzak 158
+ok   m hunt Tekrar dugmesinden uzak 157
     Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
 ok   m hunt paylasim 
 ok   m hunt hatasiz []
@@ -64,9 +64,9 @@ ok   l hell Tekrar dugmesinden uzak 157
 ok   l hell paylasim 
 ok   l hell hatasiz []
     dusman 47 boss,walker,archer,brute,zombie,bot,runner
-ok   l boss ilk 1 saniye kilitli 
+ok   l boss ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
 ok   l boss dugme ekranda ve 40px+ {'x': 526.40625, 'y': 91, 'width': 126.15625, 'height': 44}
-ok   l boss Tekrar dugmesinden uzak 159
+ok   l boss Tekrar dugmesinden uzak 160
     Flix Arkana Patron Koşusu'nda 3. patrona kadar geldim. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
 ok   l boss paylasim 
 ok   l boss hatasiz []
