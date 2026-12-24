@@ -1,0 +1,160 @@
+dil fr ['fr', 'fr', 'en']
+ok ilk fr se
+ok ekranlar fr se
+   metin fr endless | J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ?
+   metin fr story | J'ai atteint le niveau 17 de l'histoire de Flix Arkana. Tu peux faire mieux ?
+   metin fr boss | Je suis allé jusqu'au boss 3 dans la Course aux boss de Flix Arkana. Tu peux faire mieux ?
+   metin fr hunt | Sur les 40 Flix cachés dans la ville de Flix Arkana, j'en ai ramassé 31. Et toi, combien ?
+ok sonuc fr se
+dil fr ['fr', 'fr', 'en']
+ok ilk fr max
+ok ekranlar fr max
+   metin fr endless | J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ?
+   metin fr story | J'ai atteint le niveau 17 de l'histoire de Flix Arkana. Tu peux faire mieux ?
+   metin fr boss | Je suis allé jusqu'au boss 3 dans la Course aux boss de Flix Arkana. Tu peux faire mieux ?
+   metin fr hunt | Sur les 40 Flix cachés dans la ville de Flix Arkana, j'en ai ramassé 31. Et toi, combien ?
+ok sonuc fr max
+== err 0
+== tr 0
+== cut 7
+   fr | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+   fr | genis 7: x1,7🎈Mini pack1.000 🪙 + 60 💎0,99 $ ['11-magaza0-se', '11-magaza0-max']
+   fr | genis 7: x2,2🎁Pack de départKICK + 5 000 🪙 + 150 💎2,99 $ ['11-magaza0-se', '11-magaza0-max']
+   fr | genis 7: x1,5🦸Pack HérosFLICK + costumes Bonhomme de neige et Ninja  ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max']
+   fr | genis 7: x1,6🎒Pack Aventure3 nouvelles cartes + 8 000 🪙 + 700 💎9,9 ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   fr | genis 7: x1,9🌟Pack Légende3 costumes Mythic + 20 000 🪙 + 1 500 💎19 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   fr | genis 7: x1,9👑Pack Godlike3 costumes Godlike + 50 000 🪙 + 4 000 💎4 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+== miss 133
+   FLIX fr
+   Kick it, Flick it, Flix it! fr
+   Flix Arkana fr
+   Flix fr
+   FLIX TOYS fr
+   presents fr
+   II fr
+   IT! fr
+   ARKANA fr
+   KICK fr
+   FLICK fr
+   🔥 FLIX fr
+   SATIN AL fr
+   Onayla fr
+   💰 Paketlere bak fr
+   REKLAM fr
+   #1 · LA VILLE SANS COULEURS fr
+   NEW fr
+   NEW YORK. fr
+   NEW YORK. AUTREFOIS, fr
+   NEW YORK. AUTREFOIS, CHAQUE fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT fr
+   ÉTAIT PLEIN fr
+   ÉTAIT PLEIN DE fr
+   ÉTAIT PLEIN DE RIRES fr
+   ÉTAIT PLEIN DE RIRES ET fr
+   ÉTAIT PLEIN DE RIRES ET DE fr
+   ÉTAIT PLEIN DE RIRES ET DE FLIX. fr
+   MA fr
+   MA FLIX fr
+   MA FLIX REBONDIT fr
+   MA FLIX REBONDIT LE fr
+   MA FLIX REBONDIT LE PLUS fr
+   MA FLIX REBONDIT LE PLUS HAUT fr
+   MA FLIX REBONDIT LE PLUS HAUT ! fr
+   LA fr
+   LA MIENNE fr
+   LA MIENNE EST fr
+   LA MIENNE EST PLUS fr
+   LA MIENNE EST PLUS RAPIDE fr
+   LA MIENNE EST PLUS RAPIDE ! fr
+   FLICK ! fr
+   NOUVEAU ! fr
+   PARTIE INFINIE fr
+   PUIS fr
+   PUIS UN fr
+   PUIS UN JOUR, fr
+   PUIS UN JOUR, IL fr
+   PUIS UN JOUR, IL EST fr
+   PUIS UN JOUR, IL EST APPARU fr
+   PUIS UN JOUR, IL EST APPARU DANS fr
+   PUIS UN JOUR, IL EST APPARU DANS LES fr
+   PUIS UN JOUR, IL EST APPARU DANS LES VITRINES... fr
+   VITRINES... fr
+   80 elmas fr
+   500 elmas fr
+   2.600 elmas fr
+   7.000 elmas fr
+   15.000 elmas fr
+   Common fr
+   Rare fr
+   Epic fr
+   Legendary fr
+   Mythic fr
+   Godlike fr
+   x57 fr
+   VAGUE fr
+   Mode Infini fr
+   MODE INFINI fr
+   Je suis tombé à cette vague. Et toi ? fr
+   JE fr
+   JE SUIS fr
+   JE SUIS TOMBÉ fr
+   JE SUIS TOMBÉ À fr
+   JE SUIS TOMBÉ À CETTE fr
+   JE SUIS TOMBÉ À CETTE VAGUE. fr
+   VAGUE. ET fr
+   VAGUE. ET TOI fr
+   VAGUE. ET TOI ? fr
+   DERNIER fr
+   DERNIER INSTANT fr
+   ENNEMIS fr
+   TEMPS fr
+   COMBO fr
+   ARMES fr
+   FLIX ARKANA fr
+   J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ? fr
+   NIVEAU fr
+   Dans l'histoire en 40 niveaux fr
+   DANS L'HISTOIRE EN 40 NIVEAUX fr
+   Je suis tombé ici. Et toi, tu tombes où ? fr
+   JE SUIS TOMBÉ ICI. fr
+   JE SUIS TOMBÉ ICI. ET fr
+   JE SUIS TOMBÉ ICI. ET TOI, fr
+   JE SUIS TOMBÉ ICI. ET TOI, TU fr
+   TU TOMBES fr
+   TU TOMBES OÙ fr
+   TU TOMBES OÙ ? fr
+   J'ai atteint le niveau 17 de l'histoire de Flix Arkana. Tu peux faire mieux ? fr
+   BOSS fr
+   Course aux boss fr
+   COURSE AUX BOSS fr
+   Ce boss m'a arrêté. Qui t'arrêtera ? fr
+   CE fr
+   CE BOSS fr
+   CE BOSS M'A fr
+   CE BOSS M'A ARRÊTÉ. fr
+   CE BOSS M'A ARRÊTÉ. QUI fr
+   CE BOSS M'A ARRÊTÉ. QUI T'ARRÊTERA fr
+   T'ARRÊTERA ? fr
+   Je suis allé jusqu'au boss 3 dans la Course aux boss de Flix Arkana. Tu peux faire mieux ? fr
+   31 FLIX fr
+   40 Flix cachés dans la ville fr
+   40 FLIX CACHÉS DANS LA VILLE fr
+   Tu peux trouver les autres ? fr
+   TU fr
+   TU PEUX fr
+   TU PEUX TROUVER fr
+   TU PEUX TROUVER LES fr
+   TU PEUX TROUVER LES AUTRES fr
+   AUTRES ? fr
+   Sur les 40 Flix cachés dans la ville de Flix Arkana, j'en ai ramassé 31. Et toi, combien ? fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN DE fr
+   NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN DE RIRES fr
+   RIRES ET fr
+   RIRES ET DE fr
+   RIRES ET DE FLIX. fr
+   x5 fr

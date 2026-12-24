@@ -1,0 +1,169 @@
+dil en ['en', 'en', 'en']
+ok ilk en se
+ok ekranlar en se
+   metin en endless | I survived until wave 23 in Flix Arkana. Can you beat me?
+   metin en story | I reached level 17 of the Flix Arkana story. Can you beat me?
+   metin en boss | I got to boss 3 in Flix Arkana Boss Rush. Can you beat me?
+   metin en hunt | Out of 40 Flix hidden in the city in Flix Arkana, I collected 31. How many can you find?
+ok sonuc en se
+dil en ['en', 'en', 'en']
+ok ilk en max
+ok ekranlar en max
+   metin en endless | I survived until wave 23 in Flix Arkana. Can you beat me?
+   metin en story | I reached level 17 of the Flix Arkana story. Can you beat me?
+   metin en boss | I got to boss 3 in Flix Arkana Boss Rush. Can you beat me?
+   metin en hunt | Out of 40 Flix hidden in the city in Flix Arkana, I collected 31. How many can you find?
+ok sonuc en max
+dil pt ['en', 'en', 'en']
+ok ilk pt se
+dil pt ['en', 'en', 'en']
+ok ilk pt max
+== err 0
+== tr 2
+   en | 💨 Dash: a quick burst that blows up cars in your way. Use it to escape when you're cornered. 🎒 Bag: shows the powers and weapons you've collected. II: pauses the game. ['03-nasil-se', '03-nasil-max']
+   pt | 💨 Dash: a quick burst that blows up cars in your way. Use it to escape when you're cornered. 🎒 Bag: shows the powers and weapons you've collected. II: pauses the game. ['03-nasil-se', '03-nasil-max']
+== cut 8
+   en | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+   en | genis 7: x1.7🎈Mini Pack1.000 🪙 + 60 💎0,99 $ ['11-magaza0-se', '11-magaza0-max']
+   en | genis 7: x2,2🎁Starter PackKICK + 5,000 🪙 + 150 💎2,99 $ ['11-magaza0-se', '11-magaza0-max']
+   en | genis 7: x1,5🦸Hero PackFLICK + Snowman and Ninja costumes + 4,000 🪙 ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max']
+   en | genis 7: x1,6🎒Adventure Pack3 new maps + 8,000 🪙 + 700 💎9,99 $ ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   en | genis 7: x1,9🌟Legend Pack3 Mythic costumes + 20,000 🪙 + 1,500 💎19, ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   en | genis 7: x1,9👑Godlike Pack3 Godlike costumes + 50,000 🪙 + 4,000 💎4 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   pt | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+== miss 135
+   FLIX enpt
+   Kick it, Flick it, Flix it! enpt
+   Flix Arkana enpt
+   Flix enpt
+   FLIX TOYS enpt
+   presents enpt
+   II enpt
+   IT! enpt
+   ARKANA enpt
+   KICK enpt
+   FLICK enpt
+   🔥 FLIX enpt
+   SATIN AL enpt
+   Onayla enpt
+   💰 Paketlere bak enpt
+   🎬 2K · 60 fps enpt
+   REKLAM enpt
+   #1 · THE COLORLESS CITY enpt
+   NEW enpt
+   NEW YORK. enpt
+   NEW YORK. ONCE, enpt
+   NEW YORK. ONCE, EVERY enpt
+   NEW YORK. ONCE, EVERY CORNER enpt
+   NEW YORK. ONCE, EVERY CORNER OF enpt
+   NEW YORK. ONCE, EVERY CORNER OF THE enpt
+   NEW YORK. ONCE, EVERY CORNER OF THE CITY enpt
+   NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS enpt
+   NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL enpt
+   FULL OF enpt
+   FULL OF LAUGHTER enpt
+   FULL OF LAUGHTER AND enpt
+   FULL OF LAUGHTER AND FLIX. enpt
+   MY enpt
+   MY FLIX enpt
+   MY FLIX BOUNCES enpt
+   MY FLIX BOUNCES THE enpt
+   MY FLIX BOUNCES THE HIGHEST! enpt
+   MINE enpt
+   MINE IS enpt
+   MINE IS FASTER! enpt
+   FLICK! enpt
+   NEW! enpt
+   ENDLESS PLAY enpt
+   THEN enpt
+   THEN ONE enpt
+   THEN ONE DAY, enpt
+   THEN ONE DAY, IT enpt
+   THEN ONE DAY, IT SHOWED enpt
+   THEN ONE DAY, IT SHOWED UP enpt
+   THEN ONE DAY, IT SHOWED UP IN enpt
+   THEN ONE DAY, IT SHOWED UP IN THE enpt
+   THEN ONE DAY, IT SHOWED UP IN THE SHOP enpt
+   THEN ONE DAY, IT SHOWED UP IN THE SHOP WINDOWS... enpt
+   WINDOWS... enpt
+   Common en
+   Rare en
+   Epic en
+   Neon en
+   Legendary en
+   Mythic en
+   Godlike en
+   Flix Drone en
+   x5 en
+   x57 en
+   WAVE en
+   Endless mode en
+   ENDLESS MODE en
+   I fell on this wave. And you? en
+   I en
+   I FELL en
+   I FELL ON en
+   I FELL ON THIS en
+   I FELL ON THIS WAVE. en
+   I FELL ON THIS WAVE. AND en
+   I FELL ON THIS WAVE. AND YOU? en
+   YOU? en
+   LAST en
+   LAST MOMENT en
+   ENEMIES en
+   TIME en
+   COMBO en
+   WEAPONS en
+   FLIX ARKANA en
+   I survived until wave 23 in Flix Arkana. Can you beat me? en
+   LEVEL en
+   In the 40 level story en
+   IN THE 40 LEVEL STORY en
+   I fell here. Where will you fall? en
+   I FELL HERE. en
+   I FELL HERE. WHERE en
+   I FELL HERE. WHERE WILL en
+   I FELL HERE. WHERE WILL YOU en
+   YOU FALL? en
+   I reached level 17 of the Flix Arkana story. Can you beat me? en
+   BOSS en
+   Boss Rush en
+   BOSS RUSH en
+   This boss stopped me. Who will stop you? en
+   THIS en
+   THIS BOSS en
+   THIS BOSS STOPPED en
+   THIS BOSS STOPPED ME. en
+   THIS BOSS STOPPED ME. WHO en
+   WHO WILL en
+   WHO WILL STOP en
+   WHO WILL STOP YOU? en
+   I got to boss 3 in Flix Arkana Boss Rush. Can you beat me? en
+   31 FLIX en
+   40 Flix are hidden in the city en
+   40 FLIX ARE HIDDEN IN THE CITY en
+   Can you find the rest? en
+   CAN en
+   CAN YOU en
+   CAN YOU FIND en
+   CAN YOU FIND THE en
+   CAN YOU FIND THE REST? en
+   Out of 40 Flix hidden in the city in Flix Arkana, I collected 31. How many can you find? en
+   NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL OF enpt
+   NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL OF LAUGHTER enpt
+   LAUGHTER AND enpt
+   LAUGHTER AND FLIX. enpt
+   EVERYONE pt
+   EVERYONE RAN pt
+   EVERYONE RAN TO pt
+   EVERYONE RAN TO THEIR pt
+   EVERYONE RAN TO THEIR NEW pt
+   EVERYONE RAN TO THEIR NEW SCREEN. pt
+   EVERYONE RAN TO THEIR NEW SCREEN. THE pt
+   EVERYONE RAN TO THEIR NEW SCREEN. THE FLIX pt
+   EVERYONE RAN TO THEIR NEW SCREEN. THE FLIX WERE pt
+   WERE LEFT pt
+   WERE LEFT FORGOTTEN pt
+   WERE LEFT FORGOTTEN ON pt
+   WERE LEFT FORGOTTEN ON THE pt
+   WERE LEFT FORGOTTEN ON THE GROUND. pt

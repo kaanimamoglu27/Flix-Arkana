@@ -1,0 +1,753 @@
+{
+ "tr": {},
+ "cut": {
+  "de | genis 7: 🔒": [
+   "01-acilis-se",
+   "01-acilis-max"
+  ],
+  "de | genis 7: x1,7🎈Mini-Paket1.000 🪙 + 60 💎0,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "de | genis 7: x2,2🎁StarterpaketKICK + 5.000 🪙 + 150 💎2,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "de | genis 7: x1,5🦸HeldenpaketFLICK + Schneemann- und Ninja-Kostüm + 4.00": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max"
+  ],
+  "de | genis 7: x1,6🎒Abenteuerpaket3 neue Karten + 8.000 🪙 + 700 💎9,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "de | genis 7: x1,9🌟Legendenpaket3 Mythic-Kostüme + 20.000 🪙 + 1.500 💎19": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "de | genis 7: x1,9👑Godlike-Paket3 Godlike-Kostüme + 50.000 🪙 + 4.000 💎4": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ]
+ },
+ "miss": {
+  "FLIX": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "Kick it, Flick it, Flix it!": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "Flix Arkana": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "Flix": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "FLIX TOYS": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "presents": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "II": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "IT!": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "ARKANA": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "KICK": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "FLICK": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "🔥 FLIX": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "🎨 Kostüm": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "SATIN AL": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "Onayla": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "💰 Paketlere bak": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "🎬 2K · 60 fps": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "REKLAM": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "#1 · DIE FARBLOSE STADT": [
+   "de",
+   "de"
+  ],
+  "NEW": [
+   "de",
+   "de"
+  ],
+  "NEW YORK.": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE DER": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN": [
+   "de",
+   "de"
+  ],
+  "LACHEN UND": [
+   "de"
+  ],
+  "LACHEN UND FLIX.": [
+   "de"
+  ],
+  "MEIN": [
+   "de",
+   "de"
+  ],
+  "MEIN FLIX": [
+   "de",
+   "de"
+  ],
+  "MEIN FLIX SPRINGT": [
+   "de",
+   "de"
+  ],
+  "MEIN FLIX SPRINGT AM": [
+   "de",
+   "de"
+  ],
+  "MEIN FLIX SPRINGT AM HÖCHSTEN!": [
+   "de",
+   "de"
+  ],
+  "HÖCHSTEN!": [
+   "de",
+   "de"
+  ],
+  "MEINER": [
+   "de",
+   "de"
+  ],
+  "MEINER IST": [
+   "de",
+   "de"
+  ],
+  "MEINER IST SCHNELLER!": [
+   "de",
+   "de"
+  ],
+  "FLICK!": [
+   "de",
+   "de"
+  ],
+  "NEU!": [
+   "de",
+   "de"
+  ],
+  "ENDLOSSPIEL": [
+   "de",
+   "de"
+  ],
+  "DANN": [
+   "de"
+  ],
+  "DANN TAUCHTE": [
+   "de"
+  ],
+  "DANN TAUCHTE ES": [
+   "de"
+  ],
+  "DANN TAUCHTE ES EINES": [
+   "de"
+  ],
+  "DANN TAUCHTE ES EINES TAGES": [
+   "de"
+  ],
+  "DANN TAUCHTE ES EINES TAGES IN": [
+   "de"
+  ],
+  "DANN TAUCHTE ES EINES TAGES IN DEN": [
+   "de"
+  ],
+  "DANN TAUCHTE ES EINES TAGES IN DEN SCHAUFENSTERN": [
+   "de"
+  ],
+  "SCHAUFENSTERN AUF...": [
+   "de"
+  ],
+  "KICK + 5.000 🪙 + 150 💎": [
+   "de",
+   "de"
+  ],
+  "Common": [
+   "de",
+   "de"
+  ],
+  "Rare": [
+   "de",
+   "de"
+  ],
+  "Epic": [
+   "de",
+   "de"
+  ],
+  "Neon": [
+   "de",
+   "de"
+  ],
+  "Legendary": [
+   "de",
+   "de"
+  ],
+  "Mythic": [
+   "de",
+   "de"
+  ],
+  "Godlike": [
+   "de",
+   "de"
+  ],
+  "POW!": [
+   "de"
+  ],
+  "x57": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "WELLE": [
+   "de",
+   "de"
+  ],
+  "Endlosmodus": [
+   "de",
+   "de"
+  ],
+  "ENDLOSMODUS": [
+   "de",
+   "de"
+  ],
+  "In dieser Welle war Schluss. Und du?": [
+   "de",
+   "de"
+  ],
+  "IN": [
+   "de",
+   "de"
+  ],
+  "IN DIESER": [
+   "de",
+   "de"
+  ],
+  "IN DIESER WELLE": [
+   "de",
+   "de"
+  ],
+  "IN DIESER WELLE WAR": [
+   "de",
+   "de"
+  ],
+  "IN DIESER WELLE WAR SCHLUSS.": [
+   "de",
+   "de"
+  ],
+  "SCHLUSS. UND": [
+   "de",
+   "de"
+  ],
+  "SCHLUSS. UND DU?": [
+   "de",
+   "de"
+  ],
+  "LETZTER": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "LETZTER MOMENT": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "GEGNER": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "ZEIT": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "KOMBO": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "WAFFEN": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "FLIX ARKANA": [
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de",
+   "de"
+  ],
+  "Ich habe in Flix Arkana bis Welle 23 durchgehalten. Schlägst du mich?": [
+   "de",
+   "de"
+  ],
+  "LEVEL": [
+   "de",
+   "de"
+  ],
+  "In der Story mit 40 Leveln": [
+   "de",
+   "de"
+  ],
+  "IN DER STORY MIT 40 LEVELN": [
+   "de",
+   "de"
+  ],
+  "Hier war für mich Schluss. Wie weit kommst du?": [
+   "de",
+   "de"
+  ],
+  "HIER": [
+   "de",
+   "de"
+  ],
+  "HIER WAR": [
+   "de",
+   "de"
+  ],
+  "HIER WAR FÜR": [
+   "de",
+   "de"
+  ],
+  "HIER WAR FÜR MICH": [
+   "de",
+   "de"
+  ],
+  "HIER WAR FÜR MICH SCHLUSS.": [
+   "de",
+   "de"
+  ],
+  "SCHLUSS. WIE": [
+   "de",
+   "de"
+  ],
+  "SCHLUSS. WIE WEIT": [
+   "de",
+   "de"
+  ],
+  "SCHLUSS. WIE WEIT KOMMST": [
+   "de",
+   "de"
+  ],
+  "KOMMST DU?": [
+   "de",
+   "de"
+  ],
+  "Ich habe in der Story von Flix Arkana Level 17 erreicht. Schlägst du mich?": [
+   "de",
+   "de"
+  ],
+  "BOSS": [
+   "de",
+   "de"
+  ],
+  "Boss-Marathon": [
+   "de",
+   "de"
+  ],
+  "BOSS-MARATHON": [
+   "de",
+   "de"
+  ],
+  "Dieser Boss hat mich gestoppt. Wer stoppt dich?": [
+   "de",
+   "de"
+  ],
+  "DIESER": [
+   "de",
+   "de"
+  ],
+  "DIESER BOSS": [
+   "de",
+   "de"
+  ],
+  "DIESER BOSS HAT": [
+   "de",
+   "de"
+  ],
+  "DIESER BOSS HAT MICH": [
+   "de",
+   "de"
+  ],
+  "DIESER BOSS HAT MICH GESTOPPT.": [
+   "de",
+   "de"
+  ],
+  "GESTOPPT. WER": [
+   "de",
+   "de"
+  ],
+  "GESTOPPT. WER STOPPT": [
+   "de",
+   "de"
+  ],
+  "GESTOPPT. WER STOPPT DICH?": [
+   "de",
+   "de"
+  ],
+  "DICH?": [
+   "de",
+   "de"
+  ],
+  "Ich bin im Boss-Marathon von Flix Arkana bis Boss 3 gekommen. Schlägst du mich?": [
+   "de",
+   "de"
+  ],
+  "31 FLIX": [
+   "de",
+   "de"
+  ],
+  "40 Flix in der Stadt versteckt": [
+   "de",
+   "de"
+  ],
+  "40 FLIX IN DER STADT VERSTECKT": [
+   "de",
+   "de"
+  ],
+  "Findest du den Rest?": [
+   "de",
+   "de"
+  ],
+  "FINDEST": [
+   "de",
+   "de"
+  ],
+  "FINDEST DU": [
+   "de",
+   "de"
+  ],
+  "FINDEST DU DEN": [
+   "de",
+   "de"
+  ],
+  "FINDEST DU DEN REST?": [
+   "de",
+   "de"
+  ],
+  "Von 40 Flix in der Stadt von Flix Arkana habe ich 31 gesammelt. Wie viele findest du?": [
+   "de",
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN UND": [
+   "de"
+  ],
+  "NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN UND FLIX.": [
+   "de"
+  ],
+  "FLIX.": [
+   "de"
+  ],
+  "x5": [
+   "de"
+  ]
+ },
+ "err": {},
+ "adim": [
+  "ok ilk de se",
+  "ok ekranlar de se",
+  "ok sonuc de se",
+  "ok ilk de max",
+  "ok ekranlar de max",
+  "ok sonuc de max"
+ ]
+}

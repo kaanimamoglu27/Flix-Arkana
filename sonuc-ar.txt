@@ -1,0 +1,125 @@
+dil ar ['ar', 'ar', 'en']
+ok ilk ar se
+ok ekranlar ar se
+   metin ar endless | صمدت حتى الموجة 23 في Flix Arkana. هل تتفوق عليّ؟
+   metin ar story | وصلت إلى المرحلة 17 في قصة Flix Arkana. هل تتفوق عليّ؟
+   metin ar boss | وصلت إلى الزعيم 3 في سباق الزعماء في Flix Arkana. هل تتفوق عليّ؟
+   metin ar hunt | من أصل 40 من Flix المخبأة في مدينة Flix Arkana جمعت 31. كم ستجد أنت؟
+ok sonuc ar se
+dil ar ['ar', 'ar', 'en']
+ok ilk ar max
+ok ekranlar ar max
+   metin ar endless | صمدت حتى الموجة 23 في Flix Arkana. هل تتفوق عليّ؟
+   metin ar story | وصلت إلى المرحلة 17 في قصة Flix Arkana. هل تتفوق عليّ؟
+   metin ar boss | وصلت إلى الزعيم 3 في سباق الزعماء في Flix Arkana. هل تتفوق عليّ؟
+   metin ar hunt | من أصل 40 من Flix المخبأة في مدينة Flix Arkana جمعت 31. كم ستجد أنت؟
+ok sonuc ar max
+== err 0
+== tr 0
+== cut 7
+   ar | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+   ar | genis 7: x1.7🎈الحزمة الصغيرة1.000 🪙 + 60 💎0,99 $ ['11-magaza0-se', '11-magaza0-max']
+   ar | genis 7: x2,2🎁حزمة البدايةKICK + 5,000 🪙 + 150 💎2,99 $ ['11-magaza0-se', '11-magaza0-max']
+   ar | genis 7: x1,5🦸حزمة الأبطالFLICK + زيّا رجل الثلج والنينجا + 4000 🪙  ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max']
+   ar | genis 7: x1,6🎒حزمة المغامرة3 خرائط جديدة + 8,000 🪙 + 700 💎9,99 $ ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   ar | genis 7: x1,9🌟حزمة الأسطورة3 أزياء Mythic + 20,000 🪙 + 1,500 💎19,9 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   ar | genis 7: x1,9👑حزمة Godlike3 أزياء Godlike + 50,000 🪙 + 4,000 💎49,9 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+== miss 98
+   FLIX ar
+   Kick it, Flick it, Flix it! ar
+   Flix Arkana ar
+   Flix ar
+   FLIX TOYS ar
+   presents ar
+   II ar
+   IT! ar
+   ARKANA ar
+   KICK ar
+   FLICK ar
+   🔥 FLIX ar
+   SATIN AL ar
+   Onayla ar
+   💰 Paketlere bak ar
+   REKLAM ar
+   #1 · المدينة بلا ألوان ar
+   نيويورك. ar
+   نيويورك. ذات ar
+   نيويورك. ذات يوم ar
+   نيويورك. ذات يوم كان ar
+   نيويورك. ذات يوم كان في ar
+   نيويورك. ذات يوم كان في كل ar
+   نيويورك. ذات يوم كان في كل زاوية ar
+   نيويورك. ذات يوم كان في كل زاوية من ar
+   نيويورك. ذات يوم كان في كل زاوية من المدينة ar
+   المدينة ضحك ar
+   المدينة ضحك وFLIX. ar
+   FLIX خاصتي ar
+   FLIX خاصتي يقفز ar
+   FLIX خاصتي يقفز الأعلى! ar
+   خاصتي ar
+   خاصتي أسرع! ar
+   فليك! ar
+   جديد! ar
+   لعب لا نهائي ar
+   ثم ar
+   ثم في ar
+   ثم في يوم ar
+   ثم في يوم ما، ar
+   ثم في يوم ما، ظهر ar
+   ثم في يوم ما، ظهر هو ar
+   ثم في يوم ما، ظهر هو في ar
+   ثم في يوم ما، ظهر هو في واجهات ar
+   ثم في يوم ما، ظهر هو في واجهات المتاجر... ar
+   المتاجر... ar
+   Common ar
+   Rare ar
+   Epic ar
+   Legendary ar
+   Mythic ar
+   Godlike ar
+   x57 ar
+   الموجة ar
+   طور اللانهائي ar
+   سقطت في هذه الموجة. وأنت؟ ar
+   سقطت ar
+   سقطت في ar
+   سقطت في هذه ar
+   سقطت في هذه الموجة. ar
+   الموجة. وأنت؟ ar
+   اللحظة ar
+   اللحظة الأخيرة ar
+   أعداء ar
+   الوقت ar
+   كومبو ar
+   أسلحة ar
+   FLIX ARKANA ar
+   صمدت حتى الموجة 23 في Flix Arkana. هل تتفوق عليّ؟ ar
+   x5 ar
+   المرحلة ar
+   في قصة من 40 مرحلة ar
+   سقطت هنا. أين ستسقط أنت؟ ar
+   سقطت هنا. ar
+   سقطت هنا. أين ar
+   سقطت هنا. أين ستسقط ar
+   ستسقط أنت؟ ar
+   وصلت إلى المرحلة 17 في قصة Flix Arkana. هل تتفوق عليّ؟ ar
+   الزعيم ar
+   سباق الزعماء ar
+   أوقفني هذا الزعيم. من سيوقفك أنت؟ ar
+   أوقفني ar
+   أوقفني هذا ar
+   أوقفني هذا الزعيم. ar
+   أوقفني هذا الزعيم. من ar
+   من سيوقفك ar
+   من سيوقفك أنت؟ ar
+   وصلت إلى الزعيم 3 في سباق الزعماء في Flix Arkana. هل تتفوق عليّ؟ ar
+   31 FLIX ar
+   40 من Flix مخبأة في المدينة ar
+   40 من FLIX مخبأة في المدينة ar
+   هل تجد أنت الباقي؟ ar
+   هل ar
+   هل تجد ar
+   هل تجد أنت ar
+   من أصل 40 من Flix المخبأة في مدينة Flix Arkana جمعت 31. كم ستجد أنت؟ ar
+   نيويورك. ذات يوم كان في كل زاوية من المدينة ضحك ar
+   ضحك وFLIX. ar

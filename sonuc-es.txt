@@ -1,0 +1,149 @@
+dil es ['es', 'es', 'en']
+ok ilk es se
+ok ekranlar es se
+   metin es endless | Aguanté hasta la oleada 23 en Flix Arkana. ¿Puedes superarme?
+   metin es story | Llegué al nivel 17 de la historia de Flix Arkana. ¿Puedes superarme?
+   metin es boss | Llegué al jefe 3 en la Carrera de jefes de Flix Arkana. ¿Puedes superarme?
+   metin es hunt | De los 40 Flix escondidos en la ciudad de Flix Arkana recogí 31. ¿Cuántos encuentras tú?
+ok sonuc es se
+dil es ['es', 'es', 'en']
+ok ilk es max
+ok ekranlar es max
+   metin es endless | Aguanté hasta la oleada 23 en Flix Arkana. ¿Puedes superarme?
+   metin es story | Llegué al nivel 17 de la historia de Flix Arkana. ¿Puedes superarme?
+   metin es boss | Llegué al jefe 3 en la Carrera de jefes de Flix Arkana. ¿Puedes superarme?
+   metin es hunt | De los 40 Flix escondidos en la ciudad de Flix Arkana recogí 31. ¿Cuántos encuentras tú?
+ok sonuc es max
+== err 0
+== tr 3
+   es | Luz dorada al atardecer, sombras largas. ['11-magaza1-se', '11-magaza1-alt-se', '11-magaza1-max', '11-magaza1-alt-max']
+   es | Se lanza desde el cielo y araña al enemigo ['11-magaza4-max', '11-magaza4-alt-max']
+   es | Rayos sobre enemigos al azar (atraviesan la armadura de robot) ['20-oyun-boss-max']
+== cut 8
+   es | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+   es | genis 7: x1,7🎈Pack Mini1.000 🪙 + 60 💎0,99 $ ['11-magaza0-se', '11-magaza0-max']
+   es | genis 7: x2,2🎁Pack de InicioKICK + 5.000 🪙 + 150 💎2,99 $ ['11-magaza0-se', '11-magaza0-max']
+   es | genis 7: x1,5🦸Pack de HéroeFLICK + trajes de Muñeco de nieve y Ninja ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max']
+   es | genis 7: x1,6🎒Pack de Aventura3 mapas nuevos + 8.000 🪙 + 700 💎9,99 ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   es | genis 7: x1,9🌟Pack Leyenda3 disfraces Mythic + 20.000 🪙 + 1.500 💎1 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   es | genis 7: x1,9👑Pack Godlike3 disfraces Godlike + 50.000 🪙 + 4.000 💎 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   es | genis 5: 🎒 ['21-sonuc-endless-se']
+== miss 118
+   FLIX es
+   Kick it, Flick it, Flix it! es
+   Flix Arkana es
+   Flix es
+   FLIX TOYS es
+   presents es
+   II es
+   IT! es
+   ARKANA es
+   KICK es
+   FLICK es
+   🔥 FLIX es
+   SATIN AL es
+   Onayla es
+   💰 Paketlere bak es
+   🎬 2K · 60 fps es
+   REKLAM es
+   #1 · LA CIUDAD SIN COLOR es
+   NUEVA es
+   NUEVA YORK. es
+   NUEVA YORK. HUBO es
+   NUEVA YORK. HUBO UN es
+   NUEVA YORK. HUBO UN TIEMPO es
+   NUEVA YORK. HUBO UN TIEMPO EN es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE CADA es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN es
+   RINCÓN DE es
+   RINCÓN DE LA es
+   RINCÓN DE LA CIUDAD es
+   RINCÓN DE LA CIUDAD TENÍA es
+   RINCÓN DE LA CIUDAD TENÍA RISAS es
+   RINCÓN DE LA CIUDAD TENÍA RISAS Y es
+   RINCÓN DE LA CIUDAD TENÍA RISAS Y FLIX. es
+   ¡MI es
+   ¡MI FLIX es
+   ¡MI FLIX SALTA es
+   ¡MI FLIX SALTA MÁS es
+   ¡MI FLIX SALTA MÁS ALTO! es
+   ¡EL es
+   ¡EL MÍO es
+   ¡EL MÍO ES es
+   ¡EL MÍO ES MÁS es
+   ¡EL MÍO ES MÁS RÁPIDO! es
+   ¡FLICK! es
+   KICK + 5.000 🪙 + 150 💎 es
+   Common es
+   Rare es
+   Epic es
+   Legendary es
+   Mythic es
+   Godlike es
+   KAPOW! es
+   x57 es
+   OLEADA es
+   Modo Infinito es
+   MODO INFINITO es
+   Caí en esta oleada. ¿Y tú? es
+   CAÍ es
+   CAÍ EN es
+   CAÍ EN ESTA es
+   CAÍ EN ESTA OLEADA. es
+   CAÍ EN ESTA OLEADA. ¿Y es
+   CAÍ EN ESTA OLEADA. ¿Y TÚ? es
+   TÚ? es
+   ÚLTIMO es
+   ÚLTIMO MOMENTO es
+   ENEMIGOS es
+   TIEMPO es
+   COMBO es
+   ARMAS es
+   FLIX ARKANA es
+   Aguanté hasta la oleada 23 en Flix Arkana. ¿Puedes superarme? es
+   NIVEL es
+   En la historia de 40 niveles es
+   EN LA HISTORIA DE 40 NIVELES es
+   Yo caí aquí. ¿Hasta dónde llegas tú? es
+   YO es
+   YO CAÍ es
+   YO CAÍ AQUÍ. es
+   YO CAÍ AQUÍ. ¿HASTA es
+   YO CAÍ AQUÍ. ¿HASTA DÓNDE es
+   DÓNDE LLEGAS es
+   DÓNDE LLEGAS TÚ? es
+   Llegué al nivel 17 de la historia de Flix Arkana. ¿Puedes superarme? es
+   JEFE es
+   Carrera de Jefes es
+   CARRERA DE JEFES es
+   Este jefe me paró. ¿Quién te para a ti? es
+   ESTE es
+   ESTE JEFE es
+   ESTE JEFE ME es
+   ESTE JEFE ME PARÓ. es
+   ESTE JEFE ME PARÓ. ¿QUIÉN es
+   ¿QUIÉN TE es
+   ¿QUIÉN TE PARA es
+   ¿QUIÉN TE PARA A es
+   ¿QUIÉN TE PARA A TI? es
+   Llegué al jefe 3 en la Carrera de jefes de Flix Arkana. ¿Puedes superarme? es
+   x5 es
+   31 FLIX es
+   40 Flix escondidos en la ciudad es
+   40 FLIX ESCONDIDOS EN LA CIUDAD es
+   ¿Encuentras tú el resto? es
+   ¿ENCUENTRAS es
+   ¿ENCUENTRAS TÚ es
+   ¿ENCUENTRAS TÚ EL es
+   ¿ENCUENTRAS TÚ EL RESTO? es
+   RESTO? es
+   De los 40 Flix escondidos en la ciudad de Flix Arkana recogí 31. ¿Cuántos encuentras tú? es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE LA es
+   NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE LA CIUDAD es
+   CIUDAD TENÍA es
+   CIUDAD TENÍA RISAS es
+   CIUDAD TENÍA RISAS Y es
+   CIUDAD TENÍA RISAS Y FLIX. es
+   ZAP! es

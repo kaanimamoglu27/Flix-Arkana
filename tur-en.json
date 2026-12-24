@@ -1,0 +1,911 @@
+{
+ "tr": {
+  "en | 💨 Dash: a quick burst that blows up cars in your way. Use it to escape when you're cornered. 🎒 Bag: shows the powers and weapons you've collected. II: pauses the game.": [
+   "03-nasil-se",
+   "03-nasil-max"
+  ],
+  "pt | 💨 Dash: a quick burst that blows up cars in your way. Use it to escape when you're cornered. 🎒 Bag: shows the powers and weapons you've collected. II: pauses the game.": [
+   "03-nasil-se",
+   "03-nasil-max"
+  ]
+ },
+ "cut": {
+  "en | genis 7: 🔒": [
+   "01-acilis-se",
+   "01-acilis-max"
+  ],
+  "en | genis 7: x1.7🎈Mini Pack1.000 🪙 + 60 💎0,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "en | genis 7: x2,2🎁Starter PackKICK + 5,000 🪙 + 150 💎2,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "en | genis 7: x1,5🦸Hero PackFLICK + Snowman and Ninja costumes + 4,000 🪙": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max"
+  ],
+  "en | genis 7: x1,6🎒Adventure Pack3 new maps + 8,000 🪙 + 700 💎9,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "en | genis 7: x1,9🌟Legend Pack3 Mythic costumes + 20,000 🪙 + 1,500 💎19,": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "en | genis 7: x1,9👑Godlike Pack3 Godlike costumes + 50,000 🪙 + 4,000 💎4": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "pt | genis 7: 🔒": [
+   "01-acilis-se",
+   "01-acilis-max"
+  ]
+ },
+ "miss": {
+  "FLIX": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "Kick it, Flick it, Flix it!": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "Flix Arkana": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "Flix": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "FLIX TOYS": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "presents": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "II": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "IT!": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "ARKANA": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "KICK": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "FLICK": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "🔥 FLIX": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "SATIN AL": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "Onayla": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "💰 Paketlere bak": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "🎬 2K · 60 fps": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "REKLAM": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "#1 · THE COLORLESS CITY": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK.": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE,": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE CITY": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "FULL OF": [
+   "en",
+   "pt"
+  ],
+  "FULL OF LAUGHTER": [
+   "en",
+   "pt"
+  ],
+  "FULL OF LAUGHTER AND": [
+   "en",
+   "pt"
+  ],
+  "FULL OF LAUGHTER AND FLIX.": [
+   "en",
+   "pt"
+  ],
+  "MY": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MY FLIX": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MY FLIX BOUNCES": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MY FLIX BOUNCES THE": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MY FLIX BOUNCES THE HIGHEST!": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MINE": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MINE IS": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "MINE IS FASTER!": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "FLICK!": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "NEW!": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "ENDLESS PLAY": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY,": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED UP": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED UP IN": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED UP IN THE": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED UP IN THE SHOP": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "THEN ONE DAY, IT SHOWED UP IN THE SHOP WINDOWS...": [
+   "en",
+   "en",
+   "pt",
+   "pt"
+  ],
+  "WINDOWS...": [
+   "en",
+   "pt"
+  ],
+  "Common": [
+   "en",
+   "en"
+  ],
+  "Rare": [
+   "en",
+   "en"
+  ],
+  "Epic": [
+   "en",
+   "en"
+  ],
+  "Neon": [
+   "en",
+   "en"
+  ],
+  "Legendary": [
+   "en",
+   "en"
+  ],
+  "Mythic": [
+   "en",
+   "en"
+  ],
+  "Godlike": [
+   "en",
+   "en"
+  ],
+  "Flix Drone": [
+   "en",
+   "en"
+  ],
+  "x5": [
+   "en",
+   "en",
+   "en"
+  ],
+  "x57": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "WAVE": [
+   "en",
+   "en"
+  ],
+  "Endless mode": [
+   "en",
+   "en"
+  ],
+  "ENDLESS MODE": [
+   "en",
+   "en"
+  ],
+  "I fell on this wave. And you?": [
+   "en",
+   "en"
+  ],
+  "I": [
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "I FELL": [
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "I FELL ON": [
+   "en",
+   "en"
+  ],
+  "I FELL ON THIS": [
+   "en",
+   "en"
+  ],
+  "I FELL ON THIS WAVE.": [
+   "en",
+   "en"
+  ],
+  "I FELL ON THIS WAVE. AND": [
+   "en",
+   "en"
+  ],
+  "I FELL ON THIS WAVE. AND YOU?": [
+   "en",
+   "en"
+  ],
+  "YOU?": [
+   "en",
+   "en"
+  ],
+  "LAST": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "LAST MOMENT": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "ENEMIES": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "TIME": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "COMBO": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "WEAPONS": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "FLIX ARKANA": [
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en",
+   "en"
+  ],
+  "I survived until wave 23 in Flix Arkana. Can you beat me?": [
+   "en",
+   "en"
+  ],
+  "LEVEL": [
+   "en",
+   "en"
+  ],
+  "In the 40 level story": [
+   "en",
+   "en"
+  ],
+  "IN THE 40 LEVEL STORY": [
+   "en",
+   "en"
+  ],
+  "I fell here. Where will you fall?": [
+   "en",
+   "en"
+  ],
+  "I FELL HERE.": [
+   "en",
+   "en"
+  ],
+  "I FELL HERE. WHERE": [
+   "en",
+   "en"
+  ],
+  "I FELL HERE. WHERE WILL": [
+   "en",
+   "en"
+  ],
+  "I FELL HERE. WHERE WILL YOU": [
+   "en",
+   "en"
+  ],
+  "YOU FALL?": [
+   "en",
+   "en"
+  ],
+  "I reached level 17 of the Flix Arkana story. Can you beat me?": [
+   "en",
+   "en"
+  ],
+  "BOSS": [
+   "en",
+   "en"
+  ],
+  "Boss Rush": [
+   "en",
+   "en"
+  ],
+  "BOSS RUSH": [
+   "en",
+   "en"
+  ],
+  "This boss stopped me. Who will stop you?": [
+   "en",
+   "en"
+  ],
+  "THIS": [
+   "en",
+   "en"
+  ],
+  "THIS BOSS": [
+   "en",
+   "en"
+  ],
+  "THIS BOSS STOPPED": [
+   "en",
+   "en"
+  ],
+  "THIS BOSS STOPPED ME.": [
+   "en",
+   "en"
+  ],
+  "THIS BOSS STOPPED ME. WHO": [
+   "en",
+   "en"
+  ],
+  "WHO WILL": [
+   "en",
+   "en"
+  ],
+  "WHO WILL STOP": [
+   "en",
+   "en"
+  ],
+  "WHO WILL STOP YOU?": [
+   "en",
+   "en"
+  ],
+  "I got to boss 3 in Flix Arkana Boss Rush. Can you beat me?": [
+   "en",
+   "en"
+  ],
+  "31 FLIX": [
+   "en",
+   "en"
+  ],
+  "40 Flix are hidden in the city": [
+   "en",
+   "en"
+  ],
+  "40 FLIX ARE HIDDEN IN THE CITY": [
+   "en",
+   "en"
+  ],
+  "Can you find the rest?": [
+   "en",
+   "en"
+  ],
+  "CAN": [
+   "en",
+   "en"
+  ],
+  "CAN YOU": [
+   "en",
+   "en"
+  ],
+  "CAN YOU FIND": [
+   "en",
+   "en"
+  ],
+  "CAN YOU FIND THE": [
+   "en",
+   "en"
+  ],
+  "CAN YOU FIND THE REST?": [
+   "en",
+   "en"
+  ],
+  "Out of 40 Flix hidden in the city in Flix Arkana, I collected 31. How many can you find?": [
+   "en",
+   "en"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL OF": [
+   "en",
+   "pt"
+  ],
+  "NEW YORK. ONCE, EVERY CORNER OF THE CITY WAS FULL OF LAUGHTER": [
+   "en",
+   "pt"
+  ],
+  "LAUGHTER AND": [
+   "en",
+   "pt"
+  ],
+  "LAUGHTER AND FLIX.": [
+   "en",
+   "pt"
+  ],
+  "EVERYONE": [
+   "pt"
+  ],
+  "EVERYONE RAN": [
+   "pt"
+  ],
+  "EVERYONE RAN TO": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR NEW": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR NEW SCREEN.": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR NEW SCREEN. THE": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR NEW SCREEN. THE FLIX": [
+   "pt"
+  ],
+  "EVERYONE RAN TO THEIR NEW SCREEN. THE FLIX WERE": [
+   "pt"
+  ],
+  "WERE LEFT": [
+   "pt"
+  ],
+  "WERE LEFT FORGOTTEN": [
+   "pt"
+  ],
+  "WERE LEFT FORGOTTEN ON": [
+   "pt"
+  ],
+  "WERE LEFT FORGOTTEN ON THE": [
+   "pt"
+  ],
+  "WERE LEFT FORGOTTEN ON THE GROUND.": [
+   "pt"
+  ]
+ },
+ "err": {},
+ "adim": [
+  "ok ilk en se",
+  "ok ekranlar en se",
+  "ok sonuc en se",
+  "ok ilk en max",
+  "ok ekranlar en max",
+  "ok sonuc en max",
+  "ok ilk pt se",
+  "ok ilk pt max"
+ ]
+}

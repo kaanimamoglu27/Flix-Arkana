@@ -1,0 +1,150 @@
+dil de ['de', 'de', 'en']
+ok ilk de se
+ok ekranlar de se
+   metin de endless | Ich habe in Flix Arkana bis Welle 23 durchgehalten. Schlägst du mich?
+   metin de story | Ich habe in der Story von Flix Arkana Level 17 erreicht. Schlägst du mich?
+   metin de boss | Ich bin im Boss-Marathon von Flix Arkana bis Boss 3 gekommen. Schlägst du mich?
+   metin de hunt | Von 40 Flix in der Stadt von Flix Arkana habe ich 31 gesammelt. Wie viele findest du?
+ok sonuc de se
+dil de ['de', 'de', 'en']
+ok ilk de max
+ok ekranlar de max
+   metin de endless | Ich habe in Flix Arkana bis Welle 23 durchgehalten. Schlägst du mich?
+   metin de story | Ich habe in der Story von Flix Arkana Level 17 erreicht. Schlägst du mich?
+   metin de boss | Ich bin im Boss-Marathon von Flix Arkana bis Boss 3 gekommen. Schlägst du mich?
+   metin de hunt | Von 40 Flix in der Stadt von Flix Arkana habe ich 31 gesammelt. Wie viele findest du?
+ok sonuc de max
+== err 0
+== tr 0
+== cut 7
+   de | genis 7: 🔒 ['01-acilis-se', '01-acilis-max']
+   de | genis 7: x1,7🎈Mini-Paket1.000 🪙 + 60 💎0,99 $ ['11-magaza0-se', '11-magaza0-max']
+   de | genis 7: x2,2🎁StarterpaketKICK + 5.000 🪙 + 150 💎2,99 $ ['11-magaza0-se', '11-magaza0-max']
+   de | genis 7: x1,5🦸HeldenpaketFLICK + Schneemann- und Ninja-Kostüm + 4.00 ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max']
+   de | genis 7: x1,6🎒Abenteuerpaket3 neue Karten + 8.000 🪙 + 700 💎9,99 $ ['11-magaza0-se', '11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   de | genis 7: x1,9🌟Legendenpaket3 Mythic-Kostüme + 20.000 🪙 + 1.500 💎19 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+   de | genis 7: x1,9👑Godlike-Paket3 Godlike-Kostüme + 50.000 🪙 + 4.000 💎4 ['11-magaza0-alt-se', '11-magaza0-max', '11-magaza0-alt-max']
+== miss 123
+   FLIX de
+   Kick it, Flick it, Flix it! de
+   Flix Arkana de
+   Flix de
+   FLIX TOYS de
+   presents de
+   II de
+   IT! de
+   ARKANA de
+   KICK de
+   FLICK de
+   🔥 FLIX de
+   🎨 Kostüm de
+   SATIN AL de
+   Onayla de
+   💰 Paketlere bak de
+   🎬 2K · 60 fps de
+   REKLAM de
+   #1 · DIE FARBLOSE STADT de
+   NEW de
+   NEW YORK. de
+   NEW YORK. EINST de
+   NEW YORK. EINST GAB de
+   NEW YORK. EINST GAB ES de
+   NEW YORK. EINST GAB ES AN de
+   NEW YORK. EINST GAB ES AN JEDER de
+   NEW YORK. EINST GAB ES AN JEDER ECKE de
+   NEW YORK. EINST GAB ES AN JEDER ECKE DER de
+   NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT de
+   NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN de
+   LACHEN UND de
+   LACHEN UND FLIX. de
+   MEIN de
+   MEIN FLIX de
+   MEIN FLIX SPRINGT de
+   MEIN FLIX SPRINGT AM de
+   MEIN FLIX SPRINGT AM HÖCHSTEN! de
+   HÖCHSTEN! de
+   MEINER de
+   MEINER IST de
+   MEINER IST SCHNELLER! de
+   FLICK! de
+   NEU! de
+   ENDLOSSPIEL de
+   DANN de
+   DANN TAUCHTE de
+   DANN TAUCHTE ES de
+   DANN TAUCHTE ES EINES de
+   DANN TAUCHTE ES EINES TAGES de
+   DANN TAUCHTE ES EINES TAGES IN de
+   DANN TAUCHTE ES EINES TAGES IN DEN de
+   DANN TAUCHTE ES EINES TAGES IN DEN SCHAUFENSTERN de
+   SCHAUFENSTERN AUF... de
+   KICK + 5.000 🪙 + 150 💎 de
+   Common de
+   Rare de
+   Epic de
+   Neon de
+   Legendary de
+   Mythic de
+   Godlike de
+   POW! de
+   x57 de
+   WELLE de
+   Endlosmodus de
+   ENDLOSMODUS de
+   In dieser Welle war Schluss. Und du? de
+   IN de
+   IN DIESER de
+   IN DIESER WELLE de
+   IN DIESER WELLE WAR de
+   IN DIESER WELLE WAR SCHLUSS. de
+   SCHLUSS. UND de
+   SCHLUSS. UND DU? de
+   LETZTER de
+   LETZTER MOMENT de
+   GEGNER de
+   ZEIT de
+   KOMBO de
+   WAFFEN de
+   FLIX ARKANA de
+   Ich habe in Flix Arkana bis Welle 23 durchgehalten. Schlägst du mich? de
+   LEVEL de
+   In der Story mit 40 Leveln de
+   IN DER STORY MIT 40 LEVELN de
+   Hier war für mich Schluss. Wie weit kommst du? de
+   HIER de
+   HIER WAR de
+   HIER WAR FÜR de
+   HIER WAR FÜR MICH de
+   HIER WAR FÜR MICH SCHLUSS. de
+   SCHLUSS. WIE de
+   SCHLUSS. WIE WEIT de
+   SCHLUSS. WIE WEIT KOMMST de
+   KOMMST DU? de
+   Ich habe in der Story von Flix Arkana Level 17 erreicht. Schlägst du mich? de
+   BOSS de
+   Boss-Marathon de
+   BOSS-MARATHON de
+   Dieser Boss hat mich gestoppt. Wer stoppt dich? de
+   DIESER de
+   DIESER BOSS de
+   DIESER BOSS HAT de
+   DIESER BOSS HAT MICH de
+   DIESER BOSS HAT MICH GESTOPPT. de
+   GESTOPPT. WER de
+   GESTOPPT. WER STOPPT de
+   GESTOPPT. WER STOPPT DICH? de
+   DICH? de
+   Ich bin im Boss-Marathon von Flix Arkana bis Boss 3 gekommen. Schlägst du mich? de
+   31 FLIX de
+   40 Flix in der Stadt versteckt de
+   40 FLIX IN DER STADT VERSTECKT de
+   Findest du den Rest? de
+   FINDEST de
+   FINDEST DU de
+   FINDEST DU DEN de
+   FINDEST DU DEN REST? de
+   Von 40 Flix in der Stadt von Flix Arkana habe ich 31 gesammelt. Wie viele findest du? de
+   NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN UND de
+   NEW YORK. EINST GAB ES AN JEDER ECKE DER STADT LACHEN UND FLIX. de
+   FLIX. de
+   x5 de

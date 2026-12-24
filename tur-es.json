@@ -1,0 +1,738 @@
+{
+ "tr": {
+  "es | Luz dorada al atardecer, sombras largas.": [
+   "11-magaza1-se",
+   "11-magaza1-alt-se",
+   "11-magaza1-max",
+   "11-magaza1-alt-max"
+  ],
+  "es | Se lanza desde el cielo y araña al enemigo": [
+   "11-magaza4-max",
+   "11-magaza4-alt-max"
+  ],
+  "es | Rayos sobre enemigos al azar (atraviesan la armadura de robot)": [
+   "20-oyun-boss-max"
+  ]
+ },
+ "cut": {
+  "es | genis 7: 🔒": [
+   "01-acilis-se",
+   "01-acilis-max"
+  ],
+  "es | genis 7: x1,7🎈Pack Mini1.000 🪙 + 60 💎0,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "es | genis 7: x2,2🎁Pack de InicioKICK + 5.000 🪙 + 150 💎2,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "es | genis 7: x1,5🦸Pack de HéroeFLICK + trajes de Muñeco de nieve y Ninja": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max"
+  ],
+  "es | genis 7: x1,6🎒Pack de Aventura3 mapas nuevos + 8.000 🪙 + 700 💎9,99": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "es | genis 7: x1,9🌟Pack Leyenda3 disfraces Mythic + 20.000 🪙 + 1.500 💎1": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "es | genis 7: x1,9👑Pack Godlike3 disfraces Godlike + 50.000 🪙 + 4.000 💎": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "es | genis 5: 🎒": [
+   "21-sonuc-endless-se"
+  ]
+ },
+ "miss": {
+  "FLIX": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "Kick it, Flick it, Flix it!": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "Flix Arkana": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "Flix": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "FLIX TOYS": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "presents": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "II": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "IT!": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "ARKANA": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "KICK": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "FLICK": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "🔥 FLIX": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "SATIN AL": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "Onayla": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "💰 Paketlere bak": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "🎬 2K · 60 fps": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "REKLAM": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "#1 · LA CIUDAD SIN COLOR": [
+   "es",
+   "es"
+  ],
+  "NUEVA": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK.": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE CADA": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN": [
+   "es",
+   "es"
+  ],
+  "RINCÓN DE": [
+   "es"
+  ],
+  "RINCÓN DE LA": [
+   "es"
+  ],
+  "RINCÓN DE LA CIUDAD": [
+   "es"
+  ],
+  "RINCÓN DE LA CIUDAD TENÍA": [
+   "es"
+  ],
+  "RINCÓN DE LA CIUDAD TENÍA RISAS": [
+   "es"
+  ],
+  "RINCÓN DE LA CIUDAD TENÍA RISAS Y": [
+   "es"
+  ],
+  "RINCÓN DE LA CIUDAD TENÍA RISAS Y FLIX.": [
+   "es"
+  ],
+  "¡MI": [
+   "es",
+   "es"
+  ],
+  "¡MI FLIX": [
+   "es",
+   "es"
+  ],
+  "¡MI FLIX SALTA": [
+   "es",
+   "es"
+  ],
+  "¡MI FLIX SALTA MÁS": [
+   "es",
+   "es"
+  ],
+  "¡MI FLIX SALTA MÁS ALTO!": [
+   "es",
+   "es"
+  ],
+  "¡EL": [
+   "es",
+   "es"
+  ],
+  "¡EL MÍO": [
+   "es",
+   "es"
+  ],
+  "¡EL MÍO ES": [
+   "es",
+   "es"
+  ],
+  "¡EL MÍO ES MÁS": [
+   "es",
+   "es"
+  ],
+  "¡EL MÍO ES MÁS RÁPIDO!": [
+   "es",
+   "es"
+  ],
+  "¡FLICK!": [
+   "es"
+  ],
+  "KICK + 5.000 🪙 + 150 💎": [
+   "es",
+   "es"
+  ],
+  "Common": [
+   "es",
+   "es"
+  ],
+  "Rare": [
+   "es",
+   "es"
+  ],
+  "Epic": [
+   "es",
+   "es"
+  ],
+  "Legendary": [
+   "es",
+   "es"
+  ],
+  "Mythic": [
+   "es",
+   "es"
+  ],
+  "Godlike": [
+   "es",
+   "es"
+  ],
+  "KAPOW!": [
+   "es"
+  ],
+  "x57": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "OLEADA": [
+   "es",
+   "es"
+  ],
+  "Modo Infinito": [
+   "es",
+   "es"
+  ],
+  "MODO INFINITO": [
+   "es",
+   "es"
+  ],
+  "Caí en esta oleada. ¿Y tú?": [
+   "es",
+   "es"
+  ],
+  "CAÍ": [
+   "es",
+   "es"
+  ],
+  "CAÍ EN": [
+   "es",
+   "es"
+  ],
+  "CAÍ EN ESTA": [
+   "es",
+   "es"
+  ],
+  "CAÍ EN ESTA OLEADA.": [
+   "es",
+   "es"
+  ],
+  "CAÍ EN ESTA OLEADA. ¿Y": [
+   "es",
+   "es"
+  ],
+  "CAÍ EN ESTA OLEADA. ¿Y TÚ?": [
+   "es",
+   "es"
+  ],
+  "TÚ?": [
+   "es",
+   "es"
+  ],
+  "ÚLTIMO": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "ÚLTIMO MOMENTO": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "ENEMIGOS": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "TIEMPO": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "COMBO": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "ARMAS": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "FLIX ARKANA": [
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es",
+   "es"
+  ],
+  "Aguanté hasta la oleada 23 en Flix Arkana. ¿Puedes superarme?": [
+   "es",
+   "es"
+  ],
+  "NIVEL": [
+   "es",
+   "es"
+  ],
+  "En la historia de 40 niveles": [
+   "es",
+   "es"
+  ],
+  "EN LA HISTORIA DE 40 NIVELES": [
+   "es",
+   "es"
+  ],
+  "Yo caí aquí. ¿Hasta dónde llegas tú?": [
+   "es",
+   "es"
+  ],
+  "YO": [
+   "es",
+   "es"
+  ],
+  "YO CAÍ": [
+   "es",
+   "es"
+  ],
+  "YO CAÍ AQUÍ.": [
+   "es",
+   "es"
+  ],
+  "YO CAÍ AQUÍ. ¿HASTA": [
+   "es",
+   "es"
+  ],
+  "YO CAÍ AQUÍ. ¿HASTA DÓNDE": [
+   "es",
+   "es"
+  ],
+  "DÓNDE LLEGAS": [
+   "es",
+   "es"
+  ],
+  "DÓNDE LLEGAS TÚ?": [
+   "es",
+   "es"
+  ],
+  "Llegué al nivel 17 de la historia de Flix Arkana. ¿Puedes superarme?": [
+   "es",
+   "es"
+  ],
+  "JEFE": [
+   "es",
+   "es"
+  ],
+  "Carrera de Jefes": [
+   "es",
+   "es"
+  ],
+  "CARRERA DE JEFES": [
+   "es",
+   "es"
+  ],
+  "Este jefe me paró. ¿Quién te para a ti?": [
+   "es",
+   "es"
+  ],
+  "ESTE": [
+   "es",
+   "es"
+  ],
+  "ESTE JEFE": [
+   "es",
+   "es"
+  ],
+  "ESTE JEFE ME": [
+   "es",
+   "es"
+  ],
+  "ESTE JEFE ME PARÓ.": [
+   "es",
+   "es"
+  ],
+  "ESTE JEFE ME PARÓ. ¿QUIÉN": [
+   "es",
+   "es"
+  ],
+  "¿QUIÉN TE": [
+   "es",
+   "es"
+  ],
+  "¿QUIÉN TE PARA": [
+   "es",
+   "es"
+  ],
+  "¿QUIÉN TE PARA A": [
+   "es",
+   "es"
+  ],
+  "¿QUIÉN TE PARA A TI?": [
+   "es",
+   "es"
+  ],
+  "Llegué al jefe 3 en la Carrera de jefes de Flix Arkana. ¿Puedes superarme?": [
+   "es",
+   "es"
+  ],
+  "x5": [
+   "es"
+  ],
+  "31 FLIX": [
+   "es",
+   "es"
+  ],
+  "40 Flix escondidos en la ciudad": [
+   "es",
+   "es"
+  ],
+  "40 FLIX ESCONDIDOS EN LA CIUDAD": [
+   "es",
+   "es"
+  ],
+  "¿Encuentras tú el resto?": [
+   "es",
+   "es"
+  ],
+  "¿ENCUENTRAS": [
+   "es",
+   "es"
+  ],
+  "¿ENCUENTRAS TÚ": [
+   "es",
+   "es"
+  ],
+  "¿ENCUENTRAS TÚ EL": [
+   "es",
+   "es"
+  ],
+  "¿ENCUENTRAS TÚ EL RESTO?": [
+   "es",
+   "es"
+  ],
+  "RESTO?": [
+   "es",
+   "es"
+  ],
+  "De los 40 Flix escondidos en la ciudad de Flix Arkana recogí 31. ¿Cuántos encuentras tú?": [
+   "es",
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE": [
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE LA": [
+   "es"
+  ],
+  "NUEVA YORK. HUBO UN TIEMPO EN QUE CADA RINCÓN DE LA CIUDAD": [
+   "es"
+  ],
+  "CIUDAD TENÍA": [
+   "es"
+  ],
+  "CIUDAD TENÍA RISAS": [
+   "es"
+  ],
+  "CIUDAD TENÍA RISAS Y": [
+   "es"
+  ],
+  "CIUDAD TENÍA RISAS Y FLIX.": [
+   "es"
+  ],
+  "ZAP!": [
+   "es"
+  ]
+ },
+ "err": {},
+ "adim": [
+  "ok ilk es se",
+  "ok ekranlar es se",
+  "ok sonuc es se",
+  "ok ilk es max",
+  "ok ekranlar es max",
+  "ok sonuc es max"
+ ]
+}

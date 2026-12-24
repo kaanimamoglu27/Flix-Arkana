@@ -1,0 +1,772 @@
+{
+ "tr": {},
+ "cut": {
+  "fr | genis 7: 🔒": [
+   "01-acilis-se",
+   "01-acilis-max"
+  ],
+  "fr | genis 7: x1,7🎈Mini pack1.000 🪙 + 60 💎0,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "fr | genis 7: x2,2🎁Pack de départKICK + 5 000 🪙 + 150 💎2,99 $": [
+   "11-magaza0-se",
+   "11-magaza0-max"
+  ],
+  "fr | genis 7: x1,5🦸Pack HérosFLICK + costumes Bonhomme de neige et Ninja ": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max"
+  ],
+  "fr | genis 7: x1,6🎒Pack Aventure3 nouvelles cartes + 8 000 🪙 + 700 💎9,9": [
+   "11-magaza0-se",
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "fr | genis 7: x1,9🌟Pack Légende3 costumes Mythic + 20 000 🪙 + 1 500 💎19": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ],
+  "fr | genis 7: x1,9👑Pack Godlike3 costumes Godlike + 50 000 🪙 + 4 000 💎4": [
+   "11-magaza0-alt-se",
+   "11-magaza0-max",
+   "11-magaza0-alt-max"
+  ]
+ },
+ "miss": {
+  "FLIX": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "Kick it, Flick it, Flix it!": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "Flix Arkana": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "Flix": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "FLIX TOYS": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "presents": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "II": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "IT!": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "ARKANA": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "KICK": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "FLICK": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "🔥 FLIX": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "SATIN AL": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "Onayla": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "💰 Paketlere bak": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "REKLAM": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "#1 · LA VILLE SANS COULEURS": [
+   "fr",
+   "fr"
+  ],
+  "NEW": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK.": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS,": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT": [
+   "fr",
+   "fr"
+  ],
+  "ÉTAIT PLEIN": [
+   "fr"
+  ],
+  "ÉTAIT PLEIN DE": [
+   "fr"
+  ],
+  "ÉTAIT PLEIN DE RIRES": [
+   "fr"
+  ],
+  "ÉTAIT PLEIN DE RIRES ET": [
+   "fr"
+  ],
+  "ÉTAIT PLEIN DE RIRES ET DE": [
+   "fr"
+  ],
+  "ÉTAIT PLEIN DE RIRES ET DE FLIX.": [
+   "fr"
+  ],
+  "MA": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX REBONDIT": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX REBONDIT LE": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX REBONDIT LE PLUS": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX REBONDIT LE PLUS HAUT": [
+   "fr",
+   "fr"
+  ],
+  "MA FLIX REBONDIT LE PLUS HAUT !": [
+   "fr",
+   "fr"
+  ],
+  "LA": [
+   "fr",
+   "fr"
+  ],
+  "LA MIENNE": [
+   "fr",
+   "fr"
+  ],
+  "LA MIENNE EST": [
+   "fr",
+   "fr"
+  ],
+  "LA MIENNE EST PLUS": [
+   "fr",
+   "fr"
+  ],
+  "LA MIENNE EST PLUS RAPIDE": [
+   "fr",
+   "fr"
+  ],
+  "LA MIENNE EST PLUS RAPIDE !": [
+   "fr",
+   "fr"
+  ],
+  "FLICK !": [
+   "fr",
+   "fr"
+  ],
+  "NOUVEAU !": [
+   "fr",
+   "fr"
+  ],
+  "PARTIE INFINIE": [
+   "fr",
+   "fr"
+  ],
+  "PUIS": [
+   "fr"
+  ],
+  "PUIS UN": [
+   "fr"
+  ],
+  "PUIS UN JOUR,": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL EST": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL EST APPARU": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL EST APPARU DANS": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL EST APPARU DANS LES": [
+   "fr"
+  ],
+  "PUIS UN JOUR, IL EST APPARU DANS LES VITRINES...": [
+   "fr"
+  ],
+  "VITRINES...": [
+   "fr"
+  ],
+  "80 elmas": [
+   "fr",
+   "fr"
+  ],
+  "500 elmas": [
+   "fr",
+   "fr"
+  ],
+  "2.600 elmas": [
+   "fr",
+   "fr"
+  ],
+  "7.000 elmas": [
+   "fr",
+   "fr"
+  ],
+  "15.000 elmas": [
+   "fr",
+   "fr"
+  ],
+  "Common": [
+   "fr",
+   "fr"
+  ],
+  "Rare": [
+   "fr",
+   "fr"
+  ],
+  "Epic": [
+   "fr",
+   "fr"
+  ],
+  "Legendary": [
+   "fr",
+   "fr"
+  ],
+  "Mythic": [
+   "fr",
+   "fr"
+  ],
+  "Godlike": [
+   "fr",
+   "fr"
+  ],
+  "x57": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "VAGUE": [
+   "fr",
+   "fr"
+  ],
+  "Mode Infini": [
+   "fr",
+   "fr"
+  ],
+  "MODE INFINI": [
+   "fr",
+   "fr"
+  ],
+  "Je suis tombé à cette vague. Et toi ?": [
+   "fr",
+   "fr"
+  ],
+  "JE": [
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "JE SUIS": [
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ": [
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ À": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ À CETTE": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ À CETTE VAGUE.": [
+   "fr",
+   "fr"
+  ],
+  "VAGUE. ET": [
+   "fr",
+   "fr"
+  ],
+  "VAGUE. ET TOI": [
+   "fr",
+   "fr"
+  ],
+  "VAGUE. ET TOI ?": [
+   "fr",
+   "fr"
+  ],
+  "DERNIER": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "DERNIER INSTANT": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "ENNEMIS": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "TEMPS": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "COMBO": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "ARMES": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "FLIX ARKANA": [
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr",
+   "fr"
+  ],
+  "J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ?": [
+   "fr",
+   "fr"
+  ],
+  "NIVEAU": [
+   "fr",
+   "fr"
+  ],
+  "Dans l'histoire en 40 niveaux": [
+   "fr",
+   "fr"
+  ],
+  "DANS L'HISTOIRE EN 40 NIVEAUX": [
+   "fr",
+   "fr"
+  ],
+  "Je suis tombé ici. Et toi, tu tombes où ?": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ ICI.": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ ICI. ET": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ ICI. ET TOI,": [
+   "fr",
+   "fr"
+  ],
+  "JE SUIS TOMBÉ ICI. ET TOI, TU": [
+   "fr",
+   "fr"
+  ],
+  "TU TOMBES": [
+   "fr",
+   "fr"
+  ],
+  "TU TOMBES OÙ": [
+   "fr",
+   "fr"
+  ],
+  "TU TOMBES OÙ ?": [
+   "fr",
+   "fr"
+  ],
+  "J'ai atteint le niveau 17 de l'histoire de Flix Arkana. Tu peux faire mieux ?": [
+   "fr",
+   "fr"
+  ],
+  "BOSS": [
+   "fr",
+   "fr"
+  ],
+  "Course aux boss": [
+   "fr",
+   "fr"
+  ],
+  "COURSE AUX BOSS": [
+   "fr",
+   "fr"
+  ],
+  "Ce boss m'a arrêté. Qui t'arrêtera ?": [
+   "fr",
+   "fr"
+  ],
+  "CE": [
+   "fr",
+   "fr"
+  ],
+  "CE BOSS": [
+   "fr",
+   "fr"
+  ],
+  "CE BOSS M'A": [
+   "fr",
+   "fr"
+  ],
+  "CE BOSS M'A ARRÊTÉ.": [
+   "fr",
+   "fr"
+  ],
+  "CE BOSS M'A ARRÊTÉ. QUI": [
+   "fr",
+   "fr"
+  ],
+  "CE BOSS M'A ARRÊTÉ. QUI T'ARRÊTERA": [
+   "fr",
+   "fr"
+  ],
+  "T'ARRÊTERA ?": [
+   "fr",
+   "fr"
+  ],
+  "Je suis allé jusqu'au boss 3 dans la Course aux boss de Flix Arkana. Tu peux faire mieux ?": [
+   "fr",
+   "fr"
+  ],
+  "31 FLIX": [
+   "fr",
+   "fr"
+  ],
+  "40 Flix cachés dans la ville": [
+   "fr",
+   "fr"
+  ],
+  "40 FLIX CACHÉS DANS LA VILLE": [
+   "fr",
+   "fr"
+  ],
+  "Tu peux trouver les autres ?": [
+   "fr",
+   "fr"
+  ],
+  "TU": [
+   "fr",
+   "fr"
+  ],
+  "TU PEUX": [
+   "fr",
+   "fr"
+  ],
+  "TU PEUX TROUVER": [
+   "fr",
+   "fr"
+  ],
+  "TU PEUX TROUVER LES": [
+   "fr",
+   "fr"
+  ],
+  "TU PEUX TROUVER LES AUTRES": [
+   "fr",
+   "fr"
+  ],
+  "AUTRES ?": [
+   "fr",
+   "fr"
+  ],
+  "Sur les 40 Flix cachés dans la ville de Flix Arkana, j'en ai ramassé 31. Et toi, combien ?": [
+   "fr",
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN": [
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN DE": [
+   "fr"
+  ],
+  "NEW YORK. AUTREFOIS, CHAQUE COIN DE LA VILLE ÉTAIT PLEIN DE RIRES": [
+   "fr"
+  ],
+  "RIRES ET": [
+   "fr"
+  ],
+  "RIRES ET DE": [
+   "fr"
+  ],
+  "RIRES ET DE FLIX.": [
+   "fr"
+  ],
+  "x5": [
+   "fr"
+  ]
+ },
+ "err": {},
+ "adim": [
+  "ok ilk fr se",
+  "ok ekranlar fr se",
+  "ok sonuc fr se",
+  "ok ilk fr max",
+  "ok ekranlar fr max",
+  "ok sonuc fr max"
+ ]
+}
