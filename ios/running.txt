@@ -1,0 +1,1 @@
+6188	0	UIKitApplication:com.flixtoys.arkana[046b][rb-legacy]
