@@ -2086,7 +2086,7 @@ function shopDraw() {
   const P = SHOP.pv, T = SHOP.tab;
   for (const b of document.querySelectorAll('#shopTabs button')) b.classList.toggle('on', b.dataset.t === T);
   let html = ''; const jobs = [];
-  const card = (o) => `<div class="it${o.sel ? ' sel' : ''}${o.pv ? ' pv' : ''}${o.r ? ' r-' + o.r : ''}${o.deal ? ' deal' : ''}" data-a="${o.a}">${o.r ? `<i class="rar">${RAR[o.r].n}</i>` : ''}${o.val ? `<i class="val">${o.val}</i>` : ''}<div class="ii" style="${o.bg ? 'background:' + o.bg : ''}">${o.ic}</div><b>${o.n}</b><small>${o.d || ''}</small><button class="buy ${o.cls}" data-a="${o.a}">${o.btn}</button></div>`;
+  const card = (o) => `<div class="it${o.sel ? ' sel' : ''}${o.pv ? ' pv' : ''}${o.r ? ' r-' + o.r : ''}${o.deal ? ' deal' : ''}" data-a="${o.a}">${o.r ? `<i class="rar">${RAR[o.r].n}</i>` : ''}${o.val ? `<i class="val">${o.val}</i>` : ''}<div class="ii${T === 'hero' || T === 'skin' ? ' pic' : ''}" style="${o.bg ? 'background:' + o.bg : ''}">${o.ic}</div><b>${o.n}</b><small>${o.d || ''}</small><button class="buy ${o.cls}" data-a="${o.a}">${o.btn}</button></div>`;
   const state = (owned, sel, price, gem) => sel ? {btn: '✓ Seçili', cls: 'ok'} : owned ? {btn: 'Seç', cls: 'pick'} : gem ? {btn: '💎 ' + fmtN(gem), cls: (save.gems || 0) >= gem ? 'cost gem' : 'cost gem poor'} : {btn: '🪙 ' + fmtN(price), cls: (save.coins || 0) >= price ? 'cost' : 'cost poor'};
   if (T === 'hero') for (const k in HEROES) { const H = HEROES[k]; jobs.push({id: k, si: heroSkin(k), a: 'hero:' + k}); html += card(Object.assign({a: 'hero:' + k, ic: thumbIc(k, heroSkin(k), H.ic), n: H.n, d: H.d, sel: save.hero === k, pv: P.hero === k, bg: swatch(H.skins[0])}, state(own('h', k), save.hero === k, H.price))); }
   if (T === 'skin') { const H = HEROES[P.hero]; H.skins.forEach((s, i) => { const owned = i === 0 || own('hs', P.hero + ':' + i), r = rarOf(s); jobs.push({id: P.hero, si: i, a: 'hs:' + i}); html += card(Object.assign({a: 'hs:' + i, ic: thumbIc(P.hero, i, H.ic), n: s.n, d: s.d || (s.fx ? (s.fx === 'godlike' ? 'Gökkuşağı zırh, hale, ışık küreleri' : 'Parlayan zırh, ışık küreleri') : H.n + ' kostümü'), r, sel: save.hero === P.hero && heroSkin(P.hero) === i, pv: P.hs === i, bg: swatch(s)}, state(owned, save.hero === P.hero && heroSkin(P.hero) === i, s.price, s.gem))); }); }
@@ -2101,7 +2101,7 @@ function shopDraw() {
     if (sell.some(p => p.g === 'bundle' && packValue(p).kat)) html += `<p class="fine">“Kat”: paketteki altın ve elmas, en küçük paketlerle tek tek alınsa kaç kat tutardı. Kahraman, kostüm ve haritalar bu hesaba katılmadı.</p>`;
     html += `<p class="fine">${app ? (canBuy() ? 'Tek seferlik ödeme, abonelik yok. Ödeme ' + storeName() + ' üzerinden yapılır. ' : '') : 'Web sürümünde gerçek ödeme yok: test için altın eklenir. Gerçek satın alma App Store sürümünde. '}${!app || canBuy() || storeName() === 'App Store' ? '<button class="link" id="bRestore">Satın alımları geri yükle</button>' : ''}</p>`; }
   $('shopGrid').innerHTML = html; coinUI(); for (const im of document.querySelectorAll('#shopGrid .ii img')) im.parentNode.classList.add('pic'); thumbWant(jobs);
-  $('shopTitle').textContent = {hero: 'Kahramanlar', skin: HEROES[P.hero].n + ' kostümleri', comp: 'Yol arkadaşları', cskin: COMP[P.comp].n + ' kostümleri', map: 'Haritalar', gold: canBuy() ? 'Paketler, elmas ve altın' : 'Altın ve elmas'}[T];
+  $('shopTitle').textContent = {hero: 'Kahramanlar', skin: HEROES[P.hero].n + ' kostümleri', comp: 'Yol arkadaşları', cskin: COMP[P.comp].n + ' kostümleri', map: 'Haritalar', gold: canBuy() ? 'Paketler' : 'Altın ve elmas'}[T];
   for (const el of document.querySelectorAll('#shopGrid .it')) el.onclick = (ev) => shopAct(el.dataset.a, ev.target.classList.contains('buy'));
   const rb = $('bRestore'); if (rb) rb.onclick = (ev) => { ev.stopPropagation(); restorePurchases(); };
   for (const w of document.querySelectorAll('#shop .wallet .pill')) w.onclick = () => { if (SHOP.tab !== 'gold') { SHOP.tab = 'gold'; shopDraw(); } };
@@ -5414,11 +5414,12 @@ function cardDraw() {
   // masthead
   c.save(); c.translate(58, 56); c.rotate(-0.035); c.beginPath(); c.rect(0, 0, 420, 122); cmFill(c, '#e22511', 7); cmDots(c, 0, 0, 420, 122, '#8a0a0a', 0.5, 8); cmSfx(c, 'ARKANA', 210, 66, 104, 0, '#fff36b', '#ffc20e'); c.restore();
   // the claim
+  cmBurst(c, 756, 338, 226, 280, 17, '#ffe14d', 23, 8); { const parts = W.big.split(' '), two = parts.length > 1, L = two ? [parts.slice(0, -1).join(' '), parts[parts.length - 1]] : [W.big], num = /^\d/.test(L[L.length - 1]);
+    if (/^\d/.test(L[0]) && two) { cmSfx(c, L[0], 752, 290, cardFit(c, L[0], 190, 320), -0.05, '#fff', '#ffb0a0'); cmSfx(c, L[1], 758, 432, cardFit(c, L[1], 92, 330), -0.05, '#fff36b', '#ff6a1a'); }
+    else { cmSfx(c, L[0], 748, num ? 228 : 268, cardFit(c, L[0], num ? 92 : 108, 350), -0.05, '#fff36b', '#ff6a1a'); if (L[1]) cmSfx(c, L[1], 758, num ? 380 : 404, cardFit(c, L[1], num ? 200 : 140, 360), -0.05, '#fff', '#ffb0a0'); } }
   const up = cardUp(W.top); c.save(); c.translate(1020, 74); c.rotate(0.03); c.font = `38px ${CFONT}`; const tw = c.measureText(up).width + 40; c.beginPath(); c.rect(-tw, 0, tw, 60); cmFill(c, '#fff', 6); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(up, -tw / 2, 33); c.restore();
-  cmBurst(c, 748, 300, 232, 300, 17, '#ffe14d', 23, 8); { const parts = W.big.split(' '), two = parts.length > 1, L = two ? [parts.slice(0, -1).join(' '), parts[parts.length - 1]] : [W.big], num = /^\d/.test(L[L.length - 1]);
-    if (/^\d/.test(L[0]) && two) { cmSfx(c, L[0], 748, 262, cardFit(c, L[0], 210, 330), -0.05, '#fff', '#ffb0a0'); cmSfx(c, L[1], 752, 400, cardFit(c, L[1], 96, 340), -0.05, '#fff36b', '#ff6a1a'); }
-    else { cmSfx(c, L[0], 744, 206, cardFit(c, L[0], num ? 96 : 110, 370), -0.05, '#fff36b', '#ff6a1a'); if (L[1]) cmSfx(c, L[1], 752, num ? 338 : 336, cardFit(c, L[1], num ? 220 : 150, 380), -0.05, '#fff', '#ffb0a0'); } }
-  cmBubble(c, W.say, 770, 610, 470, 470, {size: 44, maxW: 370});
+  cmBubble(c, W.say, 776, 684, 480, 520, {size: 42, maxW: 400});
+  if (CARD.snap) cmCaption(c, 'Son an', 62, 1042, 260, 38);
   // numbers of the run
   const st = [[fmtN(G.kills), 'düşman'], [fmt(G.time), 'süre'], ['x' + (G.bestCombo || 0), 'kombo'], ['' + Object.keys(G.weps).length, 'silah']], bw = 236, gap = (1012 - bw * 4) / 3;
   st.forEach((v, i) => { const x = 34 + i * (bw + gap), y = 1090 + (i % 2) * 8; c.save(); c.translate(x + bw / 2, y + 62); c.rotate((i % 2 ? 1 : -1) * 0.015); c.fillStyle = INK; c.fillRect(-bw / 2 + 8, -54, bw, 124); c.beginPath(); c.rect(-bw / 2, -62, bw, 124); cmFill(c, ['#ff6a5a', '#6fd3ff', '#3ee6b5', '#ffd23f'][i], 7); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `${cardFit(c, v[0], 72, bw - 30)}px ${CFONT}`; c.fillText(v[0], 0, -14); c.font = `34px ${CFONT}`; c.fillText(cardUp(v[1]), 0, 40); c.restore(); });
