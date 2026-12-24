@@ -1,3 +1,6 @@
-• Tougher fights: every enemy is sturdier and hits harder.
-• Bosses are about twice as strong, taking them down is now a real challenge.
-• Health matters more: the strawberry card no longer fully heals and shows up less often, and hearts drop less.
+• Challenge card: when a run ends, your hero, your wave and your last moment become a comic book cover. Send it to a friend and see if they can beat you.
+• New music and sounds made for the game: separate tracks for the menu, the fight and the bosses.
+• A clearer shop: every pack says what is inside and how much more it gives.
+• Short on gold or gems? You now see exactly how much is missing and how to earn it.
+• An easier start for first-time players.
+• Result screen fixed on small phones, plus other bug fixes.

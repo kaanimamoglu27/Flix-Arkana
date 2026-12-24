@@ -1,3 +1,17 @@
+# ARKANA 1.4.0: meydan okuma kartı, açık mağaza (2026-12-24)
+
+Dal `guncelleme-indirme`: 1.3.6 (aşağıda) + yorum penceresi yaması + bu sürüm. Mağazaya gönderilmedi.
+
+- **Meydan okuma kartı:** sonuç ekranının sağ üstünde "📣 Meydan oku". Biten oyundan 1080x1350 bir çizgi roman kapağı çizilir: seçili kahraman ve kostümü, dalga / seviye / patron / Flix sayısı, son anın 3D görüntüsü, düşman, süre, kombo ve silah sayısı. Telefonun kendi paylaşım penceresi açılır (`@capacitor/filesystem` + `@capacitor/share`), web'de kart iner. Paylaşana ödül yok. Kod: `index.html` içinde `CARD` ve `cardDraw`; köprü `app/www/flix-share.js` (web için aynısı `index.html` içinde, `build_www.py` iki kopyanın aynı olduğunu denetler).
+- **Mağaza:** elle yazılmış "%300", "+50% bonus", "Popüler" etiketleri kalktı. "Küçük pakete göre aynı paraya %.. fazla", "En iyi değer" ve paketlerdeki "2,2 kat" o anki gerçek mağaza fiyatlarından hesaplanır. Uygulamada yalnızca mağazanın verdiği fiyat görünür; mağazada ürün yoksa (Google Play) satış kartları gizlenir ve nasıl kazanılacağı yazılır. Altın ya da elmas yetmezse eksik miktar ve paketlere giden düğme çıkar. Satın alma düğmesine iki kez basmak "tamamlanmadı" yazmıyor. Ürünler ve fiyatlar değişmedi.
+- **Reklam:** sonuç ekranından mağazaya giderken artık reklam açılmaz.
+- **İlk açılış:** mod seçiminde yeni oyuncuya "İlk kez mi? Buradan başla" (Hikaye). "Parmağını sürükle: yürü" yazısı çizgi romanın arkasında kalıp kayboluyordu, artık çizgi romandan sonra çıkıyor.
+- **App Store dili:** `app/tools/ios_langs.py` projeye `tr.lproj` ve `PrivacyInfo.xcprivacy` ekler. Oyunun arayüzü yalnızca Türkçe olduğu için liste de yalnızca Türkçe.
+- **Yorum penceresi:** `app/www/flix-review.js`, sınırları dosyanın başında; testi `node app/tools/test_flix_review.js`.
+- **Test:** `guncelleme-indirme-test` dalı (tarayıcı, iPhone simülatörü, Android öykünücüsü), sonuçlar `guncelleme-indirme-sonuc` dalında.
+
+---
+
 # ARKANA 1.3.6: yeni müzik ve sesler, sonuç ekranı düzeltmeleri (2026-12-12)
 
 Kaynak `index.html`; uygulama dosyası `app/www/index.html` ondan `python3 app/tools/build_www.py` ile üretilir (Android iş akışları ayrıca `npm run build` ile küçültür, iOS bu dosyayı olduğu gibi paketler).

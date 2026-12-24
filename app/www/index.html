@@ -326,6 +326,15 @@ html.sm #over .reward{display:block;width:max-content;max-width:100%;margin:0 au
 html.xs .stats{grid-template-columns:repeat(6,auto);font-size:13px}
 html.xs #how h2{font-size:22px;margin-bottom:4px!important}html.xs .how .e{font-size:22px;line-height:1.1}html.xs .how div{font-size:11px;line-height:1.15;padding:4px 6px}html.xs .how b{font-size:13px}html.xs #how .note{font-size:12px;line-height:1.25;margin:6px 0!important}html.xs #how .panel>.btn.main{position:static;font-size:20px;min-height:40px}
 #over.lock .btn,#revive.lock .btn{pointer-events:none;filter:grayscale(.5) brightness(.8)}
+/* result screen: the share button sits alone in the top corner, far from Tekrar (which may open an ad) */
+.overH{display:flex;align-items:center;justify-content:space-between;gap:22px}
+#bDare{flex:none;min-height:44px;background:#6fd3ff;white-space:nowrap}#bDare[disabled]{opacity:.6}
+html.sm .overH{gap:14px}html.sm #bDare{min-height:44px;font-size:14px;padding:4px 12px}html.xs .overH h2{font-size:24px!important}
+/* shop: short messages with a way on */
+#needL{position:absolute;inset:0;z-index:55;display:none;align-items:center;justify-content:center;background:rgba(34,22,82,.6)}#needL.on{display:flex}
+#needL .panel{width:min(400px,90%);text-align:center}#needT{font-family:Bangers,Fredoka,sans-serif;font-size:26px;letter-spacing:1px;line-height:1.1}#needL .note{margin:8px 0 12px}
+.shopOff{grid-column:1/-1;background:#fff7d6;border:3px solid #120d14;border-radius:16px;padding:10px 14px;font-weight:600;font-size:14px;line-height:1.35}.shopOff b{display:block;font-size:16px;margin-bottom:2px}
+.mode .first{background:#ff3b5c!important}
 html.xs .ctrls button{flex-direction:row;justify-content:center;gap:6px;padding:5px 6px 6px}html.xs .ctrls span{display:none}html.xs .ctrls i{font-size:19px}
 </style>
 </head>
@@ -382,6 +391,9 @@ html.xs .ctrls button{flex-direction:row;justify-content:center;gap:6px;padding:
     <div class="demo">DEMO · Bu web demosu, gerçek ödeme alınmaz. Uygulamada ödeme App Store ile yapılır.</div>
     <div class="row"><button class="btn small" id="payNo">Vazgeç</button><button class="btn small ok" id="payOk">Onayla</button></div>
   </div></div>
+
+  <div id="needL" role="dialog" aria-modal="true" aria-labelledby="needT"><div class="panel"><div id="needT"></div><p class="note" id="needD"></p>
+    <div class="row"><button class="btn small" id="needNo">Tamam</button><button class="btn small ok" id="needOk">💰 Paketlere bak</button></div></div></div>
 
   <section class="screen dim" id="modes">
     <h2>Mod seç</h2>
@@ -445,7 +457,7 @@ html.xs .ctrls button{flex-direction:row;justify-content:center;gap:6px;padding:
   <section class="screen" id="adBox"><div class="adCard"><small>REKLAM</small><div class="adLogo"><img data-logo alt="FLIX"></div><b>Kick it, Flick it, Flix it!</b><span>Gerçek Flix oyuncakları: flixtoysofficial.com</span><i id="adT">5</i></div></section>
   <section class="screen dim" id="over">
     <div class="panel">
-      <h2 id="overTitle">Düştün!</h2>
+      <div class="overH"><h2 id="overTitle">Düştün!</h2><button class="btn small" id="bDare">📣 Meydan oku</button></div>
       <p class="note" id="overNote" style="margin:8px 0"></p>
       <div class="stats" id="overStats" style="margin:0 auto 8px;width:max-content"></div>
       <p class="reward" id="overCoins"></p>
@@ -460,6 +472,7 @@ html.xs .ctrls button{flex-direction:row;justify-content:center;gap:6px;padding:
 <script src="ads.js"></script>
 <script src="native-bridge.js"></script>
 <script src="flix-review.js" data-version=""></script>
+<script src="flix-share.js"></script>
 <script src="flix-privacy.js"></script>
 <script>/* FLIX SES 2: the small sound engine of the Flix games. It holds no music: every game brings its own instruments (opt.ins),
    its own songs, metre and signature. Sounds are computed, never sampled; they are built in a Worker so the game never stops for them.
@@ -1997,27 +2010,46 @@ function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add
 
 // real-money packs (App Store / Google Play); on the web they are a clearly marked demo
 const PACKS = [
-  {id: 'bundle_mini', g: 'bundle', n: 'Mini Paket', ic: '🎈', coins: 1000, gems: 60, price: '0,99 $', tag: '1.000 🪙 + 60 💎', val: 'Başla'},
-  {id: 'starter', g: 'bundle', n: 'Başlangıç Paketi', ic: '🎁', coins: 5000, gems: 150, hero: 'kick', price: '2,99 $', tag: 'KICK + 5.000 🪙 + 150 💎', once: 1, val: '%300'},
-  {id: 'bundle_hero', g: 'bundle', n: 'Kahraman Paketi', ic: '🦸', coins: 4000, gems: 300, hero: 'flick', skins: [['flick', 3], ['kick', 3]], price: '4,99 $', tag: 'FLICK + Kardan Adam ve Ninja kostümleri + 4.000 🪙 + 300 💎', once: 1, val: '%250'},
-  {id: 'bundle_adv', g: 'bundle', n: 'Macera Paketi', ic: '🎒', coins: 8000, gems: 700, maps: ['lava', 'ice', 'quake'], price: '9,99 $', tag: '3 yeni harita + 8.000 🪙 + 700 💎', once: 1, val: '%200'},
-  {id: 'bundle_legend', g: 'bundle', n: 'Efsane Paketi', ic: '🌟', coins: 20000, gems: 1500, hero: 'kick', hero2: 'flick', skins: [['flix', 8], ['kick', 7], ['flick', 7]], price: '19,99 $', tag: '3 Mythic kostüm + 20.000 🪙 + 1.500 💎', once: 1, val: '%180'},
-  {id: 'bundle_god', g: 'bundle', n: 'Godlike Paketi', ic: '👑', coins: 50000, gems: 4000, hero: 'kick', hero2: 'flick', skins: [['flix', 9], ['kick', 8], ['flick', 8]], price: '49,99 $', tag: '3 Godlike kostüm + 50.000 🪙 + 4.000 💎', once: 1, val: 'En büyük'},
+  {id: 'bundle_mini', g: 'bundle', n: 'Mini Paket', ic: '🎈', coins: 1000, gems: 60, price: '0,99 $', tag: '1.000 🪙 + 60 💎'},
+  {id: 'starter', g: 'bundle', n: 'Başlangıç Paketi', ic: '🎁', coins: 5000, gems: 150, hero: 'kick', price: '2,99 $', tag: 'KICK + 5.000 🪙 + 150 💎', once: 1},
+  {id: 'bundle_hero', g: 'bundle', n: 'Kahraman Paketi', ic: '🦸', coins: 4000, gems: 300, hero: 'flick', skins: [['flick', 3], ['kick', 3]], price: '4,99 $', tag: 'FLICK + Kardan Adam ve Ninja kostümleri + 4.000 🪙 + 300 💎', once: 1},
+  {id: 'bundle_adv', g: 'bundle', n: 'Macera Paketi', ic: '🎒', coins: 8000, gems: 700, maps: ['lava', 'ice', 'quake'], price: '9,99 $', tag: '3 yeni harita + 8.000 🪙 + 700 💎', once: 1},
+  {id: 'bundle_legend', g: 'bundle', n: 'Efsane Paketi', ic: '🌟', coins: 20000, gems: 1500, hero: 'kick', hero2: 'flick', skins: [['flix', 8], ['kick', 7], ['flick', 7]], price: '19,99 $', tag: '3 Mythic kostüm + 20.000 🪙 + 1.500 💎', once: 1},
+  {id: 'bundle_god', g: 'bundle', n: 'Godlike Paketi', ic: '👑', coins: 50000, gems: 4000, hero: 'kick', hero2: 'flick', skins: [['flix', 9], ['kick', 8], ['flick', 8]], price: '49,99 $', tag: '3 Godlike kostüm + 50.000 🪙 + 4.000 💎', once: 1},
   {id: 'noads', g: 'vip', n: 'Reklamsız + VIP', ic: '🚫', noads: 1, price: '2,99 $', tag: 'Oyunda hiç reklam görmezsin, günlük hediye 2 katı', once: 1},
   {id: 'gems_80', g: 'gem', n: '80 elmas', ic: '💎', gems: 80, price: '0,99 $'},
-  {id: 'gems_500', g: 'gem', n: '500 elmas', ic: '💎', gems: 500, price: '4,99 $', tag: '+25% bonus'},
-  {id: 'gems_1200', g: 'gem', n: '1.200 elmas', ic: '💠', gems: 1200, price: '9,99 $', tag: '+50% bonus'},
-  {id: 'gems_2600', g: 'gem', n: '2.600 elmas', ic: '👜', gems: 2600, price: '19,99 $', tag: 'Popüler'},
-  {id: 'gems_7000', g: 'gem', n: '7.000 elmas', ic: '🧰', gems: 7000, price: '49,99 $', tag: 'Godlike için'},
-  {id: 'gems_15000', g: 'gem', n: '15.000 elmas', ic: '🏆', gems: 15000, price: '99,99 $', tag: 'En iyi değer'},
+  {id: 'gems_500', g: 'gem', n: '500 elmas', ic: '💎', gems: 500, price: '4,99 $'},
+  {id: 'gems_1200', g: 'gem', n: '1.200 elmas', ic: '💠', gems: 1200, price: '9,99 $'},
+  {id: 'gems_2600', g: 'gem', n: '2.600 elmas', ic: '👜', gems: 2600, price: '19,99 $'},
+  {id: 'gems_7000', g: 'gem', n: '7.000 elmas', ic: '🧰', gems: 7000, price: '49,99 $'},
+  {id: 'gems_15000', g: 'gem', n: '15.000 elmas', ic: '🏆', gems: 15000, price: '99,99 $'},
   {id: 'coins_1000', g: 'coin', n: '1.000 altın', ic: '🪙', coins: 1000, price: '0,99 $'},
-  {id: 'coins_6000', g: 'coin', n: '6.000 altın', ic: '💰', coins: 6000, price: '4,99 $', tag: '+20% bonus'},
-  {id: 'coins_15000', g: 'coin', n: '15.000 altın', ic: '👑', coins: 15000, price: '9,99 $', tag: '+50% bonus'},
-  {id: 'coins_40000', g: 'coin', n: '40.000 altın', ic: '🏦', coins: 40000, price: '19,99 $', tag: 'En iyi değer'}
+  {id: 'coins_6000', g: 'coin', n: '6.000 altın', ic: '💰', coins: 6000, price: '4,99 $'},
+  {id: 'coins_15000', g: 'coin', n: '15.000 altın', ic: '👑', coins: 15000, price: '9,99 $'},
+  {id: 'coins_40000', g: 'coin', n: '40.000 altın', ic: '🏦', coins: 40000, price: '19,99 $'}
 ];
 // in-game exchange: gems into gold
 const SWAPS = [{gems: 50, coins: 1000}, {gems: 200, coins: 4400}, {gems: 500, coins: 12000}];
-const SHOP = {tab: 'hero', pv: null};
+const SHOP = {tab: 'hero', pv: null, buying: null};
+// In the app every price comes from the App Store / Google Play; a pack the store does not offer is not shown at all.
+const inApp = () => !!(window.FlixNative && FlixNative.buy);
+const packPrice = p => inApp() ? (FlixNative.price && FlixNative.price(p.id)) || null : p.price;
+const packAmount = p => inApp() ? (FlixNative.amount && FlixNative.amount(p.id)) || 0 : parseFloat(p.price.replace(',', '.'));
+const canBuy = () => PACKS.some(p => packPrice(p));
+const storeName = () => inApp() && FlixNative.platform === 'android' ? 'Google Play' : 'App Store';
+// Labels are worked out from the real prices of this moment, never written by hand:
+// gem and gold packs against the smallest pack of their kind, bundles by what their gold and gems alone would cost in the smallest packs.
+function packValue(p) {
+  const by = id => PACKS.find(q => q.id === id), G1 = by('gems_80'), C1 = by('coins_1000'), a = packAmount(p), g1 = packAmount(G1), c1 = packAmount(C1); if (!a) return {};
+  if (p.g === 'gem' || p.g === 'coin') {
+    const k = p.g === 'gem' ? 'gems' : 'coins', base = p.g === 'gem' ? G1 : C1, b = p.g === 'gem' ? g1 : c1; if (!b || p === base) return {};
+    const rate = q => { const m = packAmount(q); return m ? q[k] / m : 0; }, more = Math.floor((rate(p) / rate(base) - 1) * 100 + 1e-6);
+    const top = PACKS.filter(q => q.g === p.g).every(q => q === p || rate(q) < rate(p));
+    return {d: more >= 5 ? `Küçük pakete göre aynı paraya %${more} fazla` : '', val: top && more >= 5 ? 'En iyi değer' : ''};
+  }
+  if (p.g === 'bundle' && g1 && c1) { const x = Math.floor((p.coins / C1.coins * c1 + p.gems / G1.gems * g1) / a * 10) / 10; return {val: x >= 1.2 ? String(x).replace('.', ',') + ' kat' : '', kat: x >= 1.2}; }
+  return {};
+}
 function shopOpen(tab) { SHOP.tab = tab || SHOP.tab; SHOP.pv = {hero: save.hero, hs: heroSkin(save.hero), comp: save.comp, cs: compSkin(save.comp), map: save.map}; screen('shop'); shopDraw(); SFX.card(); }
 function shopClose() { lookSaved(); screen('menu'); updateMenu(); }
 function shopDraw() {
@@ -2031,12 +2063,15 @@ function shopDraw() {
   if (T === 'comp') for (const k in COMP) { const C = COMP[k]; html += card(Object.assign({a: 'comp:' + k, ic: C.ic, n: C.n, d: C.d[0], sel: save.comp === k, pv: P.comp === k, bg: swatch(C.skins[0], 1)}, state(C.price === 0 || own('c', k), save.comp === k, C.price))); }
   if (T === 'cskin') { const C = COMP[P.comp]; C.skins.forEach((s, i) => { const owned = i === 0 || own('cs', P.comp + ':' + i); html += card(Object.assign({a: 'cs:' + i, ic: C.ic, n: s.n, d: s.fx ? 'Parlayan gövde, ışık küreleri' : C.n + ' kostümü', r: rarOf(s, 1), sel: save.comp === P.comp && compSkin(P.comp) === i, pv: P.cs === i, bg: swatch(s, 1)}, state(owned, save.comp === P.comp && compSkin(P.comp) === i, s.price, s.gem))); }); }
   if (T === 'map') for (const k in MAPS) { const M = MAPS[k]; if (k === 'dusk') html += `<h4 class="sect">🎨 Kozmetik haritalar: gökyüzü, ışık, hava</h4>`; if (k === 'lava') html += `<h4 class="sect">🎮 Oynanışı değiştiren haritalar</h4>`; html += card(Object.assign({a: 'map:' + k, ic: M.ic, n: M.n, d: M.d, sel: save.map === k, pv: P.map === k, bg: `linear-gradient(180deg,${M.sky[0]},${M.sky[2]},${M.sky[3]})`}, state(M.price === 0 || own('m', k), save.map === k, M.price))); }
-  if (T === 'gold') { let g0 = '';
-    for (const p of PACKS) { if (p.g !== g0) { g0 = p.g; html += `<h4 class="sect">${{bundle: '🎁 Paketler: altın + elmas', vip: '🚫 Reklamsız', gem: '💎 Elmas paketleri', coin: '🪙 Altın paketleri'}[p.g]}</h4>`; } const done = p.once && own('iap', p.id); html += card({a: 'iap:' + p.id, ic: p.ic, n: p.n, d: p.tag || '', deal: p.g === 'bundle' || p.g === 'vip', val: done ? '' : p.val, btn: done ? '✓ Alındı' : ((window.FlixNative && FlixNative.price && FlixNative.price(p.id)) || p.price), cls: done ? 'ok' : 'iap', bg: p.g === 'gem' ? 'linear-gradient(180deg,#e0f4ff,#6fd3ff)' : p.g === 'bundle' ? 'linear-gradient(135deg,#ffd23f 0 50%,#6fd3ff 50%)' : p.g === 'vip' ? 'linear-gradient(180deg,#3a3070,#120d2a)' : 'linear-gradient(180deg,#fff3c4,#ffd23f)'}); }
+  if (T === 'gold') { let g0 = ''; const app = inApp(), sell = PACKS.filter(p => packPrice(p) || (p.once && own('iap', p.id)));
+    if (!canBuy()) html += `<div class="shopOff"><b>Paketler şu an satışta değil</b>Altın ve elmas oynayarak kazanılır: her oyun altın, her patron 5 💎, her gün bir hediye. Kahramanlar ve kostümler bunlarla açılır.</div>`;
+    for (const p of sell) { if (p.g !== g0) { g0 = p.g; html += `<h4 class="sect">${{bundle: '🎁 Paketler: altın + elmas', vip: '🚫 Reklamsız', gem: '💎 Elmas paketleri', coin: '🪙 Altın paketleri'}[p.g]}</h4>`; } const done = p.once && own('iap', p.id), v = done ? {} : packValue(p), have = done ? [] : [p.hero, p.hero2].filter(h => h && own('h', h)).map(h => HEROES[h].n);
+      html += card({a: 'iap:' + p.id, ic: p.ic, n: p.n, d: [p.tag, v.d, have.length ? `(${have.join(', ')} sende zaten var)` : ''].filter(Boolean).join(' '), deal: p.g === 'bundle' || p.g === 'vip', val: v.val || '', btn: done ? '✓ Alındı' : SHOP.buying === p.id ? 'Açılıyor…' : packPrice(p), cls: done ? 'ok' : 'iap', bg: p.g === 'gem' ? 'linear-gradient(180deg,#e0f4ff,#6fd3ff)' : p.g === 'bundle' ? 'linear-gradient(135deg,#ffd23f 0 50%,#6fd3ff 50%)' : p.g === 'vip' ? 'linear-gradient(180deg,#3a3070,#120d2a)' : 'linear-gradient(180deg,#fff3c4,#ffd23f)'}); }
     html += `<h4 class="sect">🔁 Elmas → Altın</h4>`; SWAPS.forEach((w, i) => { html += card({a: 'ex:' + i, ic: '🔁', n: '🪙 ' + fmtN(w.coins), d: '💎 ' + w.gems + ' karşılığı', btn: '💎 ' + w.gems, cls: (save.gems || 0) >= w.gems ? 'cost gem' : 'cost gem poor', bg: 'linear-gradient(135deg,#6fd3ff 0 50%,#ffd23f 50%)'}); });
-    html += `<p class="fine">${window.FlixNative ? 'Ödemeler App Store üzerinden yapılır.' : 'Web sürümünde gerçek ödeme yok: test için altın eklenir. Gerçek satın alma App Store sürümünde.'} <button class="link" id="bRestore">Satın alımları geri yükle</button></p>`; }
+    if (sell.some(p => p.g === 'bundle' && packValue(p).kat)) html += `<p class="fine">“Kat”: paketteki altın ve elmas, en küçük paketlerle tek tek alınsa kaç kat tutardı. Kahraman, kostüm ve haritalar bu hesaba katılmadı.</p>`;
+    html += `<p class="fine">${app ? (canBuy() ? 'Tek seferlik ödeme, abonelik yok. Ödeme ' + storeName() + ' üzerinden yapılır. ' : '') : 'Web sürümünde gerçek ödeme yok: test için altın eklenir. Gerçek satın alma App Store sürümünde. '}${!app || canBuy() || storeName() === 'App Store' ? '<button class="link" id="bRestore">Satın alımları geri yükle</button>' : ''}</p>`; }
   $('shopGrid').innerHTML = html; coinUI(); for (const im of document.querySelectorAll('#shopGrid .ii img')) im.parentNode.classList.add('pic'); thumbWant(jobs);
-  $('shopTitle').textContent = {hero: 'Kahramanlar', skin: HEROES[P.hero].n + ' kostümleri', comp: 'Yol arkadaşları', cskin: COMP[P.comp].n + ' kostümleri', map: 'Haritalar', gold: 'Paketler, elmas ve altın'}[T];
+  $('shopTitle').textContent = {hero: 'Kahramanlar', skin: HEROES[P.hero].n + ' kostümleri', comp: 'Yol arkadaşları', cskin: COMP[P.comp].n + ' kostümleri', map: 'Haritalar', gold: canBuy() ? 'Paketler, elmas ve altın' : 'Altın ve elmas'}[T];
   for (const el of document.querySelectorAll('#shopGrid .it')) el.onclick = (ev) => shopAct(el.dataset.a, ev.target.classList.contains('buy'));
   const rb = $('bRestore'); if (rb) rb.onclick = (ev) => { ev.stopPropagation(); restorePurchases(); };
   for (const w of document.querySelectorAll('#shop .wallet .pill')) w.onclick = () => { if (SHOP.tab !== 'gold') { SHOP.tab = 'gold'; shopDraw(); } };
@@ -2044,8 +2079,9 @@ function shopDraw() {
 }
 // shop portraits: each hero costume is rendered once into a small picture, one per frame so the shop never stalls
 const THUMB = {cache: {}, q: [], busy: 0};
-function heroThumb(id, si, face) {
-  const key = id + ':' + si + (face ? ':f' : ''); if (THUMB.cache[key]) return THUMB.cache[key]; if (!R.on) return null;
+// big: a large cut-out for the share card instead, {cv, x, y, w, h} with the box the hero fills
+function heroThumb(id, si, face, big) {
+  const key = id + ':' + si + (face ? ':f' : ''); if (!big && THUMB.cache[key]) return THUMB.cache[key]; if (!R.on) return null;
   try {
     if (!THUMB.r) { const c = document.createElement('canvas'); c.width = c.height = 192; THUMB.r = new THREE.WebGLRenderer({canvas: c, antialias: true, alpha: true, preserveDrawingBuffer: true}); THUMB.r.setPixelRatio(1); THUMB.r.setSize(192, 192, false); THUMB.r.setClearColor(0x000000, 0);
       THUMB.scene = new THREE.Scene(); THUMB.scene.add(new THREE.HemisphereLight(0xffffff, 0x5a4a6a, 0.85)); const d = new THREE.DirectionalLight(0xfff2e0, 0.95); d.position.set(2.5, 4, 5); THUMB.scene.add(d); const r2 = new THREE.DirectionalLight(0x9fb8ff, 0.6); r2.position.set(-3, 2.5, -4); THUMB.scene.add(r2);
@@ -2055,7 +2091,11 @@ function heroThumb(id, si, face) {
     skinFx(rig, HEROES[id].skins[si]); if (rig.fxAura) rig.fxAura.visible = false;
     rig.g.rotation.y = face ? -0.25 : -0.4; if (face) { const fy = rig.kind === 'flix' ? box.min.y + h * 0.52 : box.max.y - h * 0.3; THUMB.cam.position.set(0, fy + h * 0.04, h * 1.15); THUMB.cam.lookAt(0, fy, 0); } else { THUMB.cam.position.set(0, cy + h * 0.06, h * 2.15); THUMB.cam.lookAt(0, cy, 0); }
     if (rig.kind === 'flix') animFlix(rig, 0.4, 0, false, false, true); else if (rig.pal) animPal(rig, 0.4, 0, false, false, true);
+    if (big) THUMB.r.setSize(big, big, false);
     THUMB.scene.add(rig.g); THUMB.r.render(THUMB.scene, THUMB.cam); THUMB.scene.remove(rig.g);
+    if (big) { const cv = document.createElement('canvas'); cv.width = cv.height = big; const q = cv.getContext('2d', {willReadFrequently: true}); q.drawImage(THUMB.r.domElement, 0, 0); THUMB.r.setSize(192, 192, false);
+      const px = q.getImageData(0, 0, big, big).data; let x0 = big, y0 = big, x1 = 0, y1 = 0; for (let y = 0; y < big; y += 2) for (let x = 0; x < big; x += 2) if (px[(y * big + x) * 4 + 3] > 40) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      return x1 > x0 && y1 > y0 ? {cv, x: x0, y: y0, w: x1 - x0 + 2, h: y1 - y0 + 2} : null; }
     return (THUMB.cache[key] = THUMB.r.domElement.toDataURL('image/png'));
   } catch (e) { HQSEG = 0; return null; }
 }
@@ -2068,10 +2108,18 @@ function thumbStep() {
 function thumbIc(id, si, ic, face) { const u = THUMB.cache[id + ':' + si + (face ? ':f' : '')]; return u ? `<img src="${u}" alt="">` : ic; }
 function swatch(s, comp) { const a = '#' + (comp ? s.a : s.plate).toString(16).padStart(6, '0'), b = '#' + (comp ? s.b : s.acc).toString(16).padStart(6, '0'), c = '#' + (comp ? (s.e || s.c) : s.glow).toString(16).padStart(6, '0'); return `linear-gradient(135deg,${a} 0 45%,${b} 45% 75%,${c} 75%)`; }
 function pay(price, what, gem) {
-  if (gem) { if ((save.gems || 0) < gem) { toast('Yetersiz elmas. Patronları yenerek elmas kazan ya da Elmas sekmesine bak.'); SFX.block(); return false; } addGems(-gem); SFX.win(); toast(what + ' açıldı!'); return true; }
-  if ((save.coins || 0) < price) { toast('Yetersiz altın. Oynayarak altın kazan ya da Elmas & Altın sekmesine bak.'); SFX.block(); return false; }
+  if (gem) { if ((save.gems || 0) < gem) { needBox(gem - (save.gems || 0), 1); return false; } addGems(-gem); SFX.win(); toast(what + ' açıldı!'); return true; }
+  if ((save.coins || 0) < price) { needBox(price - (save.coins || 0)); return false; }
   addCoins(-price); SFX.level(); toast(what + ' açıldı!'); return true;
 }
+// not enough gold or gems: says how much is missing and how to earn it; the way to the packs only when they can be bought
+function needBox(n, gem) {
+  SFX.block(); const buy = canBuy() && SHOP.tab !== 'gold'; $('needT').textContent = (gem ? '💎 ' : '🪙 ') + fmtN(n) + (gem ? ' elmas' : ' altın') + ' daha gerekiyor';
+  $('needD').textContent = (gem ? 'Patronları yenerek ve günlük hediyeyle elmas kazanırsın.' : 'Her oyun altın kazandırır: ne kadar dayanırsan o kadar çok.') + (buy ? ' Beklemek istemezsen paketlere bakabilirsin.' : '');
+  $('needOk').style.display = buy ? '' : 'none'; $('needL').classList.add('on');
+}
+$('needNo').onclick = () => { $('needL').classList.remove('on'); SFX.card(); };
+$('needOk').onclick = () => { $('needL').classList.remove('on'); SHOP.tab = 'gold'; shopDraw(); $('shopGrid').scrollTop = 0; SFX.card(); };
 function shopAct(a, isBtn) {
   const [cat, k] = a.split(':'), P = SHOP.pv;
   if (cat === 'iap') { if (isBtn) buyPack(k); return; }
@@ -2093,7 +2141,8 @@ function shopAct(a, isBtn) {
 function buyPack(id) {
   const p = PACKS.find(q => q.id === id); if (!p || (p.once && own('iap', id))) return;
   // in the app the bridge calls FlixGrant for every paid transaction (also ones that finish later, e.g. after a restart or "Ask to Buy")
-  if (window.FlixNative && FlixNative.buy) FlixNative.buy(id).then(ok => { if (ok === 'pending') toast('Satın alma onay bekliyor. Onaylanınca otomatik eklenecek.'); else if (!ok) toast('Satın alma tamamlanmadı.'); }).catch(() => toast('Satın alma tamamlanmadı.'));
+  if (inApp()) { if (SHOP.buying) return; SHOP.buying = id; const end = () => { SHOP.buying = null; if ($('shop').classList.contains('on')) shopDraw(); }; shopDraw();
+    FlixNative.buy(id).then(ok => { end(); if (ok === 'pending') toast('Satın alma onay bekliyor. Onaylanınca otomatik eklenecek.'); else if (!ok) toast('Satın alma tamamlanmadı, para alınmadı.'); }).catch(() => { end(); toast('Satın alma tamamlanmadı.'); }); }
   else payDemo(p);
 }
 // web only: a clearly marked demo confirm (like Flix Atış), no money is taken; the app path above is unchanged
@@ -2122,7 +2171,7 @@ function packUnlocks(p) {
   if (p.noads) save.noads = 1;
 }
 function restorePurchases() {
-  if (window.FlixNative && FlixNative.restore) FlixNative.restore().then(ids => { for (const id of ids || []) { const p = PACKS.find(q => q.id === id); if (p && p.once) { grant('iap', id); packUnlocks(p); } } persist(); toast(ids && ids.length ? 'Satın alımlar geri yüklendi.' : 'Geri yüklenecek satın alım bulunamadı.'); shopDraw(); }).catch(() => toast('App Store\'a ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene.'));
+  if (window.FlixNative && FlixNative.restore) FlixNative.restore().then(ids => { for (const id of ids || []) { const p = PACKS.find(q => q.id === id); if (p && p.once) { grant('iap', id); packUnlocks(p); } } persist(); toast(ids && ids.length ? 'Satın alımlar geri yüklendi.' : 'Geri yüklenecek satın alım bulunamadı.'); shopDraw(); }).catch(() => toast(storeName() + ' açılamadı. İnternet bağlantını kontrol edip tekrar dene.'));
   else toast('Geri yükleme App Store sürümünde çalışır.');
 }
 
@@ -2449,8 +2498,11 @@ function newRun(mode) {
   setArena(mode === 'hell'); cityPrep();
   recompute(); updateAbilBar(); doomReset(mode === 'story'); $('tSoul').style.display = mode === 'story' ? '' : 'none';
   hideScreens(); $('hud').classList.add('on'); $('bPause').style.display = 'block';
-  startWave(1); if (mode === 'story') comicShow('intro+p10', null, 'Başla ▶'); if (mode === 'hell') banner('😈 CEHENNEM', 'Ateş yağmurundan kaç, lav taşınca ortaya koş!', 3.4); $('hint').style.display = 'block'; setTimeout(() => $('hint').style.display = 'none', 7000);
+  startWave(1); if (mode === 'story') comicShow('intro+p10', showHint, 'Başla ▶'); if (mode === 'hell') banner('😈 CEHENNEM', 'Ateş yağmurundan kaç, lav taşınca ortaya koş!', 3.4); if (mode !== 'story') showHint();
 }
+// how to walk, for 7 seconds of play (in the story it starts after the comic pages: before 1.4 they covered it)
+let hintT = 0;
+function showHint() { $('hint').style.display = 'block'; clearTimeout(hintT); hintT = setTimeout(() => $('hint').style.display = 'none', 7000); }
 // stray taps from the fight must not press a button that just appeared under the thumb
 function lockScreen(id) { const e = $(id); e.classList.add('lock'); e._lock = performance.now() + 1000; clearTimeout(e._lockT); e._lockT = setTimeout(() => e.classList.remove('lock'), 1000); }
 function scrLocked(id) { return performance.now() < ($(id)._lock || 0); }
@@ -2734,7 +2786,7 @@ function hurt(dmg, src) {
   const sty = G.mode === 'story' && !G.endless; dmg *= (1 - 0.07 * (G.pas.armor || 0)) * (G.mode === 'hell' ? 1.15 : 1) * (sty ? 1.1 + G.wave * 0.008 : 1) * (isEnd() ? 0.8 * endStep(G.wave) : 1) * DF().dmg * HARD * END25(); G.hp -= dmg; G.inv = (sty && G.wave > 8) || (isEnd() && G.wave > 4) ? 0.4 : 0.5; G.shake = Math.max(G.shake, 0.35);
   SFX.hurt(); buzz(40); $('flash').style.opacity = 1; setTimeout(() => $('flash').style.opacity = 0, 140);
   if (src) { const l = Math.hypot(G.px - src.x, G.pz - src.z) || 1; G.kx = (G.px - src.x) / l * 6; G.kz = (G.pz - src.z) / l * 6; }
-  if (G.hp <= 0) { G.hp = 0; G.state = 'dying'; G.dieT = 0; G.fell = true; G.slowT = 1.2; banner('', curHero().n + ' yere düştü...', 1.4); }
+  if (G.hp <= 0) { G.hp = 0; G.state = 'dying'; G.dieT = 0; G.fell = true; G.slowT = 1.2; CARD.want = true; banner('', curHero().n + ' yere düştü...', 1.4); }
 }
 function dropGem(x, z, v) {
   const xv = v * G.stat.xp;
@@ -3348,11 +3400,11 @@ function gameOver(won) {
   $('bEndless').style.display = won && G.mode === 'story' && !G.endless ? '' : 'none';
   const nx = nextSkin(); if (nx) { const need = nx.sk.price - (save.coins || 0), nm = HEROES[nx.h].n + ' · ' + nx.sk.n;
     $('overCoins').insertAdjacentHTML('beforeend', `<span class="nextSkin">${need <= 0 ? '🎉 Yeni kostüm alabilirsin: ' + nm + '! Mağazaya bak.' : '🎯 Sıradaki kostüm: ' + nm + ' · ' + fmtN(need) + ' 🪙 kaldı'}</span>`); }
-  screen('over'); lockScreen('over'); updateMenu();
+  CARD.won = !!won; CARD.rec = bestS; screen('over'); lockScreen('over'); updateMenu(); cardFonts();
   // rating prompt (app only, flix-review.js): every finished run counts, won or lost
   if (counted && window.FlixReview) { window.FlixReview.roundFinished(); window.FlixReview.maybeAsk(() => G.state === 'over' && $('over').classList.contains('on')); }
 }
-function victory() { if (G.mode === 'story') doomTarget(1); SFX.win(); confetti(G.px, 1, G.pz, 150, 2); if (G.mode === 'story' && !G.endless) comicShow('finale', startEpilogue, 'Devam ▶'); else gameOver(true); }
+function victory() { CARD.want = true; if (G.mode === 'story') doomTarget(1); SFX.win(); confetti(G.px, 1, G.pz, 150, 2); if (G.mode === 'story' && !G.endless) comicShow('finale', startEpilogue, 'Devam ▶'); else gameOver(true); }
 
 /* ---------- input ---------- */
 const stick = {id: null, ox: 0, oy: 0}, tap = {id: null, x: 0, y: 0, wx: 0, wz: 0, on: false};
@@ -3667,6 +3719,7 @@ function render(dt, rdt) {
   chrTick();
   instRanges();
   if (R.post && save.q !== 'fast') R.post.render(); else R.renderer.render(R.scene, R.cam);
+  if (CARD.want) cardSnap();
   drawFX(rdt, dt);
 }
 const RGBC = new Map(); function RGB(c) { let v = RGBC.get(c); if (v === undefined) { v = 'rgb(' + c + ')'; if (RGBC.size < 400) RGBC.set(c, v); } return v; }
@@ -4013,7 +4066,7 @@ function tickModes(dt) {
       else if (r.life <= 0) { G.riftO = null; banner('', 'Yarık kayboldu...', 1.2); }
     }
   }
-  if (G.mode === 'hunt') { G.huntT -= dt; if (G.flixGot >= HUNT_GOAL) { victory(); return; } if (G.huntT <= 0) { G.huntT = 0; G.state = 'dying'; G.dieT = 0.6; banner('', 'Süre bitti!', 1.4); } }
+  if (G.mode === 'hunt') { G.huntT -= dt; if (G.flixGot >= HUNT_GOAL) { victory(); return; } if (G.huntT <= 0) { CARD.want = true; G.huntT = 0; G.state = 'dying'; G.dieT = 0.6; banner('', 'Süre bitti!', 1.4); } }
 }
 function openChestQuiet() { const got = []; for (let i = 0; i < 3; i++) { const opts = cardOptions(); if (!opts.length) break; const o = opts[Math.floor(Math.random() * opts.length)]; applyCard(o); got.push(o.ic); } if (got.length) FX.nums.push({x: G.px, y: 3.4, z: G.pz, t: 1.6, txt: got.join(' '), col: '255,255,255', big: true}); }
 function renderPicks(t) {
@@ -5288,6 +5341,72 @@ $('bComicSkip').addEventListener('click', e => { e.stopPropagation(); comicClose
 $('comicCv').addEventListener('click', comicNext);
 
 
+/* ---------- share card: a comic cover of this very run (1080x1350), drawn with the comic book tools above ---------- */
+// want: copy the 3D picture of the next frame (set when the hero falls or wins); snap: that picture
+const CARD = {want: false, snap: null, won: false, rec: false};
+function cardSnap() { // right after the frame is drawn: the only moment a WebGL canvas can be copied
+  CARD.want = false;
+  try { const g = R.renderer.domElement, h = Math.min(g.height, 900), w = Math.round(g.width / g.height * h), c = document.createElement('canvas'); c.width = w; c.height = h; c.getContext('2d').drawImage(g, 0, 0, w, h); CARD.snap = c; } catch (e) { CARD.snap = null; }
+}
+function cardFonts() { try { return document.fonts.load('40px Bangers', 'FLIX İŞĞÜÇÖ ışğ 123'); } catch (e) { return Promise.resolve(); } }
+function cardUp(s) { return cmUp(s).replace(/FLİX/g, 'FLIX'); }
+// what the player did, in words; every number is from this run
+function cardWords() {
+  const w = G.wave, n = curHero().n, won = CARD.won;
+  if (G.mode === 'story') return won ? {big: 'VORTEKS DÜŞTÜ', top: '40 seviye bitti', say: 'Şehri ben kurtardım. Sıra sende!', txt: 'Flix Arkana\'da VORTEKS\'i yendim, 40 seviyelik hikaye bitti. Sen de yapabilir misin?'}
+    : {big: G.endless ? 'DALGA ' + w : 'SEVİYE ' + w, top: G.endless ? 'Hikaye bitti, savaş sürdü' : '40 seviyelik hikayede', say: 'Ben burada düştüm. Sen nerede düşersin?', txt: `Flix Arkana hikayesinde ${w}. ${G.endless ? 'dalgaya' : 'seviyeye'} çıktım. Beni geçebilir misin?`};
+  if (G.mode === 'hunt') return {big: G.flixGot + ' FLIX', top: won ? 'Hepsi toplandı' : 'Şehirde 40 Flix saklı', say: won ? 'Hepsini buldum. Sen kaç dakikada bulursun?' : 'Kalanları sen bulabilir misin?', txt: `Flix Arkana'da şehirdeki 40 Flix'in ${G.flixGot} tanesini topladım. Sen kaç tane bulursun?`};
+  if (G.mode === 'boss') return won ? {big: 'HEPSİ DÜŞTÜ', top: 'Patron Koşusu', say: 'Bütün patronları yendim. Var mısın?', txt: 'Flix Arkana\'da Patron Koşusu\'nu bitirdim. Sen de yapabilir misin?'}
+    : {big: w + '. PATRON', top: 'Patron Koşusu', say: 'Beni bu patron durdurdu. Seni kim durdurur?', txt: `Flix Arkana Patron Koşusu'nda ${w}. patrona kadar geldim. Beni geçebilir misin?`};
+  return {big: 'DALGA ' + w, top: MODES[G.mode].n + ' modu', say: G.mode === 'hell' ? 'Cehennemden buraya kadar. Sen dayanır mısın?' : 'Ben bu dalgada düştüm. Ya sen?', txt: `Flix Arkana'da ${G.mode === 'hell' ? 'Cehennem modunda ' : ''}${w}. dalgaya kadar dayandım. Beni geçebilir misin?`};
+}
+function cardFit(c, txt, size, maxW) { c.font = `${size}px ${CFONT}`; const w = c.measureText(txt).width; return w > maxW ? Math.floor(size * maxW / w) : size; }
+function cardDraw() {
+  const cv = document.createElement('canvas'); cv.width = 1080; cv.height = 1350; const c = cv.getContext('2d'), W = cardWords();
+  const sky = {story: ['#7b3cff', '#ff6fb5'], endless: ['#1668e0', '#6fe0ff'], boss: ['#ff9a1a', '#ffe14d'], hunt: ['#0fae8e', '#c8ff8a'], hell: ['#3a0408', '#ff4a10']}[G.mode] || ['#1668e0', '#6fe0ff'];
+  c.fillStyle = '#f2e6c9'; c.fillRect(0, 0, 1080, 1350); cmDots(c, 0, 0, 1080, 1350, '#d8c49a', 0.6, 9);
+  const panel = (pts, art) => { const xs = pts.filter((_, i) => !(i % 2)), ys = pts.filter((_, i) => i % 2), x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+    c.save(); c.translate(11, 12); cmPoly(c, pts); c.fillStyle = INK; c.fill(); c.restore(); c.save(); cmPoly(c, pts); c.clip(); c.translate(x, y); art(w, h); c.restore(); cmPoly(c, pts); c.strokeStyle = INK; c.lineWidth = 9; c.lineJoin = 'miter'; c.stroke(); };
+  // cover panel: sky of the mode, action lines, the city
+  panel([34, 34, 1046, 34, 1046, 742, 34, 826], (w, h) => {
+    cmSky(c, w, h, sky[0], sky[1]); cmSpeed(c, w, h, w * 0.3, h * 0.55, 70, G.mode === 'hell' ? 'rgba(255,180,60,.3)' : 'rgba(255,255,255,.3)', 41, 0.12);
+    cmDots(c, 0, 0, w, h, 'rgba(0,0,0,.7)', 0.12, 10);
+    cmCity(c, w, h * 1.02, 77, {cols: G.mode === 'hell' ? ['#2a0a08', '#3a100a', '#1e0604'] : ['#2a2350', '#3a3070', '#1f1a40'], hMin: h * 0.12, hMax: h * 0.34, win: G.mode === 'hell' ? '#ff6a1a' : '#ffd23f', lit: 0.4, bw: w / 11});
+  });
+  // the picture of the last moment, taken from the game
+  if (CARD.snap) { panel([34, 860, 1046, 778, 1046, 1070, 34, 1114], (w, h) => { const s = CARD.snap, k = Math.max(w / (s.width * 0.8), h / (s.height * 0.5)), dw = s.width * k, dh = s.height * k; c.imageSmoothingQuality = 'high'; c.drawImage(s, w / 2 - dw / 2, h / 2 - dh * 0.5, dw, dh); }); }
+  else panel([34, 860, 1046, 778, 1046, 1070, 34, 1114], (w, h) => { cmSky(c, w, h, '#120d14', sky[0]); cmSpeed(c, w, h, w / 2, h / 2, 60, 'rgba(255,255,255,.2)', 9, 0.1); });
+  // hero of the run, with a thick ink edge like a cut-out
+  const hero = heroThumb(save.hero, heroSkin(save.hero), 0, 900);
+  if (hero) { const b = hero, k = 700 / b.h, dw = b.w * k, x = 300 - dw / 2, y = 176, o = document.createElement('canvas'); o.width = 1080; o.height = 1000; const q = o.getContext('2d');
+    for (let i = 0; i < 24; i++) { const a = i / 24 * TAU; q.drawImage(b.cv, b.x, b.y, b.w, b.h, x + Math.cos(a) * 9, y + Math.sin(a) * 9, dw, 700); } q.globalCompositeOperation = 'source-in'; q.fillStyle = INK; q.fillRect(0, 0, 1080, 1000); q.globalCompositeOperation = 'source-over'; q.drawImage(b.cv, b.x, b.y, b.w, b.h, x, y, dw, 700); c.drawImage(o, 0, 0); }
+  else cmFlix(c, 300, 870, 2.2, {pose: 'fight', shout: 1}, 1);
+  // masthead
+  c.save(); c.translate(58, 56); c.rotate(-0.035); c.beginPath(); c.rect(0, 0, 420, 122); cmFill(c, '#e22511', 7); cmDots(c, 0, 0, 420, 122, '#8a0a0a', 0.5, 8); cmSfx(c, 'ARKANA', 210, 66, 104, 0, '#fff36b', '#ffc20e'); c.restore();
+  // the claim
+  const up = cardUp(W.top); c.save(); c.translate(1020, 74); c.rotate(0.03); c.font = `38px ${CFONT}`; const tw = c.measureText(up).width + 40; c.beginPath(); c.rect(-tw, 0, tw, 60); cmFill(c, '#fff', 6); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(up, -tw / 2, 33); c.restore();
+  cmBurst(c, 748, 300, 232, 300, 17, '#ffe14d', 23, 8); { const parts = W.big.split(' '), two = parts.length > 1, L = two ? [parts.slice(0, -1).join(' '), parts[parts.length - 1]] : [W.big], num = /^\d/.test(L[L.length - 1]);
+    if (/^\d/.test(L[0]) && two) { cmSfx(c, L[0], 748, 262, cardFit(c, L[0], 210, 330), -0.05, '#fff', '#ffb0a0'); cmSfx(c, L[1], 752, 400, cardFit(c, L[1], 96, 340), -0.05, '#fff36b', '#ff6a1a'); }
+    else { cmSfx(c, L[0], 744, 206, cardFit(c, L[0], num ? 96 : 110, 370), -0.05, '#fff36b', '#ff6a1a'); if (L[1]) cmSfx(c, L[1], 752, num ? 338 : 336, cardFit(c, L[1], num ? 220 : 150, 380), -0.05, '#fff', '#ffb0a0'); } }
+  cmBubble(c, W.say, 770, 610, 470, 470, {size: 44, maxW: 370});
+  // numbers of the run
+  const st = [[fmtN(G.kills), 'düşman'], [fmt(G.time), 'süre'], ['x' + (G.bestCombo || 0), 'kombo'], ['' + Object.keys(G.weps).length, 'silah']], bw = 236, gap = (1012 - bw * 4) / 3;
+  st.forEach((v, i) => { const x = 34 + i * (bw + gap), y = 1090 + (i % 2) * 8; c.save(); c.translate(x + bw / 2, y + 62); c.rotate((i % 2 ? 1 : -1) * 0.015); c.fillStyle = INK; c.fillRect(-bw / 2 + 8, -54, bw, 124); c.beginPath(); c.rect(-bw / 2, -62, bw, 124); cmFill(c, ['#ff6a5a', '#6fd3ff', '#3ee6b5', '#ffd23f'][i], 7); c.fillStyle = INK; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `${cardFit(c, v[0], 72, bw - 30)}px ${CFONT}`; c.fillText(v[0], 0, -14); c.font = `34px ${CFONT}`; c.fillText(cardUp(v[1]), 0, 40); c.restore(); });
+  // where to get it
+  c.fillStyle = INK; c.fillRect(0, 1242, 1080, 108); c.fillStyle = '#ffc20e'; c.fillRect(0, 1236, 1080, 8);
+  c.textBaseline = 'middle'; c.textAlign = 'left'; c.font = `62px ${CFONT}`; c.fillStyle = '#ffe14d'; c.fillText('FLIX ARKANA', 40, 1299); const nx = 40 + c.measureText('FLIX ARKANA').width + 34;
+  c.font = '600 32px Fredoka, sans-serif'; c.fillStyle = '#fff'; c.textAlign = 'right'; const ln = 'App Store ve Google Play\'de ücretsiz', lw = c.measureText(ln).width, room = 1040 - nx; if (lw > room) c.font = `600 ${Math.floor(32 * room / lw)}px Fredoka, sans-serif`; c.fillText(ln, 1040, 1300);
+  return {cv, text: W.txt};
+}
+$('bDare').onclick = async () => {
+  const b = $('bDare'); if (INTER.busy || scrLocked('over') || b.disabled || !window.FlixShare) return; b.disabled = true; SFX.card();
+  try { const k = cardDraw(), r = await FlixShare.send(k.cv, {game: 'arkana', title: 'Flix Arkana', text: k.text});
+    if (r === 'failed') toast('Paylaşım açılamadı. Biraz sonra tekrar dene.'); else if (r === 'saved') toast('Kart indirildi. Şimdi arkadaşına gönder!'); }
+  catch (e) { console.warn('card', e); toast('Paylaşım açılamadı. Biraz sonra tekrar dene.'); }
+  b.disabled = false;
+};
+if (!window.FlixShare) $('bDare').style.display = 'none';
+
 // main menu fun: Flix figures float up, the hero shows off a trick now and then (tap him for one)
 function buildFloaters() {
   const box = $('floaters'); if (!box || box.childElementCount) return;
@@ -5576,13 +5695,13 @@ $('bAgain').onclick = () => leaveOver(() => newRun(G.mode));
 $('bEndless').onclick = () => { if (INTER.busy || scrLocked('over')) return; for (const c of DOOM.civ) { c.play = false; c.t = 99; } G.epiT = 0; G.endless = true; G.state = 'play'; hideScreens(); $('bPause').style.display = 'block'; startWave(G.wave + 1); };
 function modesOpen() {
   const b = save.best || {};
-  $('modeList').innerHTML = Object.keys(MODES).map(k => `<button class="mode" data-m="${k}"><i>${MODES[k].ic}</i><b>${MODES[k].n}</b><span>${MODES[k].d}</span>${b[k] || recBest(k) ? `<small>${[recBest(k) ? '🏆 En fazla ' + recTxt(k, recBest(k)) : '', b[k] ? 'Rekor ' + fmtN(b[k]) : ''].filter(Boolean).join(' · ')}</small>` : ''}</button>`).join('');
+  $('modeList').innerHTML = Object.keys(MODES).map(k => `<button class="mode" data-m="${k}"><i>${MODES[k].ic}</i><b>${MODES[k].n}</b><span>${MODES[k].d}</span>${k === 'story' && !save.seenHow && !save.bestTime ? '<small class="first">İlk kez mi? Buradan başla</small>' : ''}${b[k] || recBest(k) ? `<small>${[recBest(k) ? '🏆 En fazla ' + recTxt(k, recBest(k)) : '', b[k] ? 'Rekor ' + fmtN(b[k]) : ''].filter(Boolean).join(' · ')}</small>` : ''}</button>`).join('');
   for (const el of document.querySelectorAll('.mode')) el.onclick = () => { const m = el.dataset.m; SFX.card(); if (!save.seenHow) { save.seenHow = true; persist(); screen('how'); $('bHowOk').onclick = () => newRun(m); } else newRun(m); };
   screen('modes');
 }
 $('bPlay').onclick = () => { initAudio(); askMotion(); modesOpen(); };
 $('bModesBack').onclick = () => screen('menu');
-$('bShop').onclick = () => shopOpen('hero'); $('bShop2').onclick = () => leaveOver(() => { toMenu(); shopOpen('hero'); }); $('bShopDone').onclick = shopClose;
+$('bShop').onclick = () => shopOpen('hero'); $('bShop2').onclick = () => { if (INTER.busy || scrLocked('over')) return; toMenu(); shopOpen('hero'); }; // never an ad on the way to the shop $('bShopDone').onclick = shopClose;
 for (const b of document.querySelectorAll('#shopTabs button')) b.onclick = () => { SHOP.tab = b.dataset.t; shopDraw(); SFX.card(); };
 $('bHow').onclick = () => { screen('how'); $('bHowOk').onclick = () => screen('menu'); };
 let setFrom = 'menu';

@@ -1,5 +1,5 @@
 /* ARKANA native bridge (Capacitor 8).
-   The game calls window.FlixNative.{buy, restore, price, haptic, showRewardedAd}.
+   The game calls window.FlixNative.{buy, restore, price, amount, platform, haptic, showRewardedAd}.
    On the web this file does nothing and the store runs as a clearly marked demo.
    Inside the iOS / Android app it connects to:
      - cordova-plugin-purchase (CdvPurchase v13) for App Store / Google Play in-app purchases
@@ -109,6 +109,9 @@
     },
     // localized price string from the store, e.g. "₺44,99"; null until the store has loaded
     price(id) { const p = store && store.get(id); return p && p.pricing ? p.pricing.price : null; },
+    // the same price as a number (for the "%.. fazla" labels in the shop); 0 until the store has loaded
+    amount(id) { const p = store && store.get(id); return p && p.pricing && p.pricing.priceMicros ? p.pricing.priceMicros / 1e6 : 0; },
+    platform: ios ? 'ios' : 'android',
     haptic,
     showRewardedAd
   };
