@@ -22,9 +22,9 @@ ok   s hunt Tekrar dugmesinden uzak 138
 ok   s hunt paylasim 
 ok   s hunt hatasiz []
     dusman 46 walker,archer,brute,zombie,bot,runner
-ok   m endless ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
+ok   m endless ilk 1 saniye kilitli 
 ok   m endless dugme ekranda ve 40px+ {'x': 401.09375, 'y': 63.5, 'width': 126.15625, 'height': 44}
-ok   m endless Tekrar dugmesinden uzak 159
+ok   m endless Tekrar dugmesinden uzak 160
     Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
 ok   m endless paylasim 
 ok   m vazgecince sessiz 
@@ -39,7 +39,7 @@ ok   m hunt Tekrar dugmesinden uzak 157
 ok   m hunt paylasim 
 ok   m hunt hatasiz []
     dusman 46 walker,archer,brute,zombie,bot,runner
-ok   l endless ilk 1 saniye kilitli 
+ok   l endless ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
 ok   l endless dugme ekranda ve 40px+ {'x': 533.59375, 'y': 91, 'width': 126.15625, 'height': 44}
 ok   l endless Tekrar dugmesinden uzak 159
     Flix Arkana'da 23. dalgaya kadar dayandım. Beni geçebilir misin? https://www.flixgamestudios.com/indir/arkana/
@@ -71,7 +71,7 @@ ok   l boss Tekrar dugmesinden uzak 160
 ok   l boss paylasim 
 ok   l boss hatasiz []
     dusman 46 walker,archer,brute,zombie,bot,runner
-ok   l hunt ilk 1 saniye kilitli (gec dokundu, sayilmaz) 
+ok   l hunt ilk 1 saniye kilitli 
 ok   l hunt dugme ekranda ve 40px+ {'x': 526.40625, 'y': 92, 'width': 126.15625, 'height': 44}
 ok   l hunt Tekrar dugmesinden uzak 157
     Flix Arkana'da şehirdeki 40 Flix'in 31 tanesini topladım. Sen kaç tane bulursun? https://www.flixgamestudios.com/indir/arkana/
