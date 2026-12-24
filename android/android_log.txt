@@ -1,0 +1,68 @@
+12-24 09:10:37.651  1844  1844 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 09:10:37.655  1844  1844 I AndroidRuntime: Using default boot image
+12-24 09:10:37.655  1844  1844 I AndroidRuntime: Leaving lock profiling enabled
+12-24 09:10:37.782  1844  1844 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-24 09:10:37.889  1844  1844 I AndroidRuntime: VM exiting with result code 0.
+12-24 09:10:41.509  1870  1870 D Capacitor: Starting BridgeActivity
+12-24 09:10:41.547  1870  1870 D Capacitor: Registering plugin instance: CapacitorCookies
+12-24 09:10:41.553  1870  1870 D Capacitor: Registering plugin instance: WebView
+12-24 09:10:41.556  1870  1870 D Capacitor: Registering plugin instance: CapacitorHttp
+12-24 09:10:41.558  1870  1870 D Capacitor: Registering plugin instance: SystemBars
+12-24 09:10:41.562  1870  1870 D Capacitor: Registering plugin instance: AdMob
+12-24 09:10:41.575  1870  1870 D Capacitor: Registering plugin instance: InAppReview
+12-24 09:10:41.580  1870  1870 D Capacitor: Registering plugin instance: Filesystem
+12-24 09:10:41.581  1870  1870 D Capacitor: Registering plugin instance: Haptics
+12-24 09:10:41.588  1870  1870 D Capacitor: Registering plugin instance: Share
+12-24 09:10:41.606  1870  1870 D Capacitor: Registering plugin instance: StatusBar
+12-24 09:10:41.613  1870  1870 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-24 09:10:41.613  1870  1870 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-24 09:10:41.616  1870  1870 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-24 09:10:41.616  1870  1870 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-24 09:10:42.282  1870  1870 D Capacitor: App started
+12-24 09:10:42.310  1870  1870 D Capacitor: App resumed
+12-24 09:10:42.664  1870  1870 D Capacitor: App paused
+12-24 09:10:42.668  1870  1870 D Capacitor: App stopped
+12-24 09:10:42.673  1870  1870 D Capacitor: Saving instance state!
+12-24 09:10:42.725  1870  1870 D Capacitor: App destroyed
+12-24 09:10:42.850  1870  1870 D Capacitor: Starting BridgeActivity
+12-24 09:10:42.858  1870  1870 D Capacitor: Registering plugin instance: CapacitorCookies
+12-24 09:10:42.862  1870  1870 D Capacitor: Registering plugin instance: WebView
+12-24 09:10:42.864  1870  1870 D Capacitor: Registering plugin instance: CapacitorHttp
+12-24 09:10:42.870  1870  1870 D Capacitor: Registering plugin instance: SystemBars
+12-24 09:10:42.875  1870  1870 D Capacitor: Registering plugin instance: AdMob
+12-24 09:10:42.878  1870  1870 D Capacitor: Registering plugin instance: InAppReview
+12-24 09:10:42.881  1870  1870 D Capacitor: Registering plugin instance: Filesystem
+12-24 09:10:42.884  1870  1870 D Capacitor: Registering plugin instance: Haptics
+12-24 09:10:42.887  1870  1870 D Capacitor: Registering plugin instance: Share
+12-24 09:10:42.892  1870  1870 D Capacitor: Registering plugin instance: StatusBar
+12-24 09:10:42.901  1870  1870 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-24 09:10:42.901  1870  1870 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-24 09:10:42.902  1870  1870 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-24 09:10:42.902  1870  1870 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-24 09:10:43.295  1870  1870 D Capacitor: App started
+12-24 09:10:43.301  1870  1870 D Capacitor: App resumed
+12-24 09:10:43.603  1870  1870 I Capacitor/Console: File:  - Line 2779 - Msg: onscript loading complete
+12-24 09:10:43.603  1870  1870 I Capacitor/Console: File:  - Line 5874 - Msg: Create CdvPurchase...
+12-24 09:10:45.373  1870  1870 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-24 09:10:45.542  1870  1870 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 68153788, pluginId: StatusBar, methodName: hide
+12-24 09:10:45.543  1870  1870 V Capacitor: callback: 68153788, pluginId: StatusBar, methodName: hide, methodData: {}
+12-24 09:10:45.694  1870  1870 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarVisibilityChanged
+12-24 09:10:45.694  1870  1870 D Capacitor/StatusBarPlugin: No listeners found for event statusBarVisibilityChanged
+12-24 09:10:46.622  1870  1870 W Capacitor/Console: File: https://localhost/three.min.js - Line 6 - Msg: THREE.MeshLambertMaterial: 'flatShading' is not a property of this material.
+12-24 09:10:47.000  1870  1870 W Capacitor/Console: File: https://localhost/three.min.js - Line 6 - Msg: THREE.MeshLambertMaterial: 'flatShading' is not a property of this material.
+12-24 09:11:28.370  1870  1870 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-24 09:11:47.078  1870  1870 I Capacitor/Console: File:  - Line 2568 - Msg: deviceready has not fired after 5 seconds.
+12-24 09:11:47.078  1870  1870 I Capacitor/Console: File:  - Line 2561 - Msg: Channel not fired: onDOMContentLoaded
+12-24 09:11:50.250  1870  1870 V Capacitor/Plugin: To native (Cordova plugin): callbackId: InAppBillingPlugin1103432249, service: InAppBillingPlugin, action: setListener, actionArgs: []
+12-24 09:11:50.255  1870  1870 V Capacitor/Plugin: To native (Cordova plugin): callbackId: InAppBillingPlugin1103432250, service: InAppBillingPlugin, action: init, actionArgs: []
+12-24 09:11:52.394  1870  1870 W Capacitor/Console: File: https://localhost/native-bridge.js - Line 68 - Msg: store error [object Object]
+12-24 09:12:20.404  1870  1870 I Capacitor/Console: File: https://localhost/ - Line 156 - Msg: TEST share button
+12-24 09:12:21.337  1870  3974 I CapacitorCookies: Getting cookies at: 'https://firebaselogging.googleapis.com/v0cc/log/batch?format=json_proto3'
+12-24 09:12:24.765  1870  1870 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-24 09:12:24.944  1870  1870 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 68153789, pluginId: Filesystem, methodName: writeFile
+12-24 09:12:26.039  1870  1870 V Capacitor: callback: 68153789, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"flix-arkana.png","data":"iVBORw0KGgoAAAANSUhEUgAABDgAAAVGCAYAAAB7TwuKAAAAAXNSR0IArs4c6QAAIABJREFUeF7svQmUJMlZJvj5GUdm5J2VR91VfVff3epWo6MXIQlYLiEYQAMSD2loCSQuLTBvdvfNvDnev
+12-24 09:12:29.332  1870  1870 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.flixtoys.arkana/cache/flix-arkana.png"}
+12-24 09:12:29.333  1870  1870 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-24 09:12:29.897  1870  1870 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 68153790, pluginId: Share, methodName: share
+12-24 09:12:29.897  1870  1870 V Capacitor: callback: 68153790, pluginId: Share, methodName: share, methodData: {"title":"Flix Arkana","text":"Flix Arkana'da 12. dalgaya kadar dayandım. Beni geçebilir misin? https:\/\/www.flixgamestudios.com\/indir\/arkana\/","dialogTitle":"Flix Arkana","files":["fi
+12-24 09:12:31.613  1870  1870 D Capacitor: App paused
