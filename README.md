@@ -23,6 +23,15 @@ Kaynak `index.html`; uygulama dosyası `app/www/index.html` ondan `python3 app/t
 - **Mola > Ana menü** artık o oyunun altınını, elmasını ve rekorunu veriyor (önceden siliniyordu).
 - Patron Koşusu'nun ilk kartlarında "Güç -2!" yazıyordu, "Başlangıç gücü: bir kart seç!" oldu.
 - Küçük telefon (568x320): sonuç ekranındaki Ana menü / Mağaza düğmeleri ve Nasıl oynanır yazısı kesilmiyor; "Yeni kostüm" satırı okunuyor; menüde FLIX yazısı ekrandan taşmıyor.
+# ARKANA: 6 dil, her modda 5 seviyede bir silah, ayrıntılı Nasıl oynanır (2026-11-18)
+
+- **Diller:** Türkçe, English, Français, Deutsch, Español, العربية. Seçim ⚙️ Ayarlar'daki 🌐 Dil satırında, cihazda saklanır (`localStorage.flixLang`). İlk açılışta telefonun dili gelir, oyunda olmayan dilde English açılır; eski oyuncu Türkçe kalır (`i18n/ilk.json`).
+- Çeviri katmanı `i18n/`: oyunun Türkçe metni kaynak. `flix-i18n.js` ekrandaki her yazıyı (HTML, düğmeler, canvas yazıları, çizgi roman balonları) `i18n/ceviri_*.tsv` tablosundan bulup seçili dilde gösterir. Tablo satırı: `tr<TAB>en<TAB>fr<TAB>de<TAB>es<TAB>ar`. Sayılı metinler tek satırla çözülür ("Dalga 1" satırı "Dalga 27"yi de çevirir). Yeni metin eklenince tabloya satır ekleyip `python3 i18n/apply_i18n.py` çalıştır (index.html'deki `FLIX-I18N` bloğunu yeniler), sonra `python3 app/tools/build_www.py`.
+- Çizgi roman yazıları satırlara bölünmeden önce çevriliyor (`cmUp`), böylece her dilde balonlar doğru kırılıyor. Arapçada yazılar sağdan sola.
+- **Her 5 seviyede yeni silah, tüm modlarda:** Hikaye, Sonsuz, Cehennem ve Flix Avı'nda her 5 dalgada 8 efsanevi silahtan biri geliyordu; Patron Koşusu'nda hiç gelmiyordu. Artık Patron Koşusu'nda da karakter 5, 10, 15... seviyeye çıktığında yeni efsanevi silah veriliyor (`legGift(n, force)`, `gainXp`).
+- **Nasıl oynanır** ayrıntılandı: 4 kartın altında kaydırılabilir bölümler (kontroller ve atılma, seviye ve kartlar, 5 seviyede bir silah ve 8 silahın adı, FLIX gücü, 5 modun kuralları, uyarı işaretleri, oynanışı değiştiren haritalar, reklamla devam, altın ve elmas).
+- Ayarlar paneli küçük ekranlarda kaydırılabilir (dil satırı eklenince yatay telefonda taşıyordu).
+- Reklamlar kontrol edildi, değişiklik gerekmedi: ödüllü reklam sadece ölünce ve isteğe bağlı (oyun başına bir kez), geçiş reklamı sadece sonuç ekranından çıkarken (ilk 2 oyundan sonra, en az 2 oyunda bir, en az 3 dakika arayla), Reklamsız + VIP'te hiç reklam yok.
 
 ---
 
