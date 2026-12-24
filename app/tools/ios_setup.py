@@ -71,6 +71,13 @@ if any(v.strip().strip('"') != '1' for v in re.findall(r'TARGETED_DEVICE_FAMILY\
     raise RuntimeError('iPhone-only device family validation failed')
 print('Validated iPhone-only TARGETED_DEVICE_FAMILY for', device_family_count, 'Xcode build configurations')
 if os.environ.get('BUILD_NUMBER'): s = re.sub(r'CURRENT_PROJECT_VERSION = [^;]+;', 'CURRENT_PROJECT_VERSION = %s;' % os.environ['BUILD_NUMBER'], s)
+# rating prompt (www/flix-review.js) asks once per app version: the iOS workflow ships the committed www, so the version is written here
+page = ios / 'App' / 'public' / 'index.html'
+if os.environ.get('APP_VERSION') and page.exists():
+    h = page.read_text(encoding='utf-8')
+    h, n = re.subn(r'(<script src="flix-review.js" data-version=")[^"]*"', lambda m: m.group(1) + re.sub(r'[^0-9A-Za-z.]', '', os.environ['APP_VERSION']) + '"', h)
+    if n != 1: raise SystemExit('flix-review.js tag not found in public/index.html')
+    page.write_text(h, encoding='utf-8')
 if os.environ.get('APP_VERSION'): s = re.sub(r'MARKETING_VERSION = [^;]+;', 'MARKETING_VERSION = %s;' % os.environ['APP_VERSION'], s)
 pbx.write_text(s)
 print('iOS project ready: landscape, icon, launch screen, AdMob id', pl['GADApplicationIdentifier'])

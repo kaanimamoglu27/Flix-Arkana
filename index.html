@@ -3339,7 +3339,7 @@ function settleRun(won) {
   return {bestS, gain, gg};
 }
 function gameOver(won) {
-  if (G.state !== 'over' && G.time >= INTER.minRunSec) INTER.runs++;
+  const counted = G.state !== 'over' && G.time >= INTER.minRunSec; if (counted) INTER.runs++;
   if (!won) SFX.lose();
   G.state = 'over'; $('stickBase').classList.remove('on'); $('bPause').style.display = 'none';
   const {bestS, gain, gg} = settleRun(won);
@@ -3351,6 +3351,8 @@ function gameOver(won) {
   const nx = nextSkin(); if (nx) { const need = nx.sk.price - (save.coins || 0), nm = HEROES[nx.h].n + ' · ' + nx.sk.n;
     $('overCoins').insertAdjacentHTML('beforeend', `<span class="nextSkin">${need <= 0 ? '🎉 Yeni kostüm alabilirsin: ' + nm + '! Mağazaya bak.' : '🎯 Sıradaki kostüm: ' + nm + ' · ' + fmtN(need) + ' 🪙 kaldı'}</span>`); }
   screen('over'); lockScreen('over'); updateMenu();
+  // rating prompt (app only, flix-review.js): every finished run counts, won or lost
+  if (counted && window.FlixReview) { window.FlixReview.roundFinished(); window.FlixReview.maybeAsk(() => G.state === 'over' && $('over').classList.contains('on')); }
 }
 function victory() { if (G.mode === 'story') doomTarget(1); SFX.win(); confetti(G.px, 1, G.pz, 150, 2); if (G.mode === 'story' && !G.endless) comicShow('finale', startEpilogue, 'Devam ▶'); else gameOver(true); }
 
