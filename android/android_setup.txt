@@ -1,0 +1,1 @@
+Android: AdMob app id ca-app-pub-9939733946730095~9041119051 | version 1.4.0 code 1 | icon /home/runner/work/Flix-Arkana/Flix-Arkana/app/store/icon-1024.png | orientation sensorLandscape
