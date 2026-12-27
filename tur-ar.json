@@ -1,0 +1,351 @@
+{
+ "tr": {},
+ "cut": {
+  "ar | genis 7: 🔒": [
+   "01-ilk-se",
+   "02-adimlar-se",
+   "04-uc-adim-se",
+   "06-donem-se",
+   "07-donem-pencere-se",
+   "10-hosgeldin-se",
+   "11-donem-disi-se",
+   "12-eski-oyuncu-se",
+   "13-yaz-se",
+   "13-sonbahar-se",
+   "01-ilk-max",
+   "02-adimlar-max",
+   "04-uc-adim-max",
+   "06-donem-max",
+   "07-donem-pencere-max",
+   "10-hosgeldin-max",
+   "11-donem-disi-max",
+   "12-eski-oyuncu-max",
+   "13-yaz-max",
+   "13-sonbahar-max"
+  ],
+  "ar | genis 6: ⭐ خطواتك الأولى 0/3": [
+   "01-ilk-se",
+   "02-adimlar-se",
+   "01-ilk-max",
+   "02-adimlar-max"
+  ],
+  "ar | genis 6: ⭐ خطواتك الأولى 3/3": [
+   "04-uc-adim-se",
+   "04-uc-adim-max"
+  ],
+  "ar | genis 6: ❄️ مهرجان الثلج حتى 15 فبراير": [
+   "06-donem-se",
+   "07-donem-pencere-se",
+   "06-donem-max",
+   "07-donem-pencere-max"
+  ],
+  "ar | genis 9: 🛒 المتجر": [
+   "11-donem-disi-se"
+  ],
+  "ar | genis 6: 🌸 مهرجان الزهور حتى 10 مايو": [
+   "12-eski-oyuncu-se",
+   "12-eski-oyuncu-max"
+  ],
+  "ar | genis 6: 🫧 مهرجان البحر حتى 10 أغسطس": [
+   "13-yaz-se",
+   "13-yaz-max"
+  ],
+  "ar | genis 6: 🏮 مهرجان الفوانيس حتى 5 نوفمبر": [
+   "13-sonbahar-se",
+   "13-sonbahar-max"
+  ],
+  "ar | genis 8: 🛒 المتجر": [
+   "11-donem-disi-max"
+  ]
+ },
+ "miss": {
+  "FLIX": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "Kick it, Flick it, Flix it!": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "Flix Arkana": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "Flix": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "FLIX TOYS": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "presents": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "II": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "IT!": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "ARKANA": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "KICK": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "FLICK": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "🔥 FLIX": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "SATIN AL": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "Onayla": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "💰 Paketlere bak": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "REKLAM": [
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar",
+   "ar"
+  ],
+  "BOOM!": [
+   "ar"
+  ],
+  "x14": [
+   "ar",
+   "ar"
+  ],
+  "ZAP!": [
+   "ar"
+  ],
+  "x57": [
+   "ar"
+  ],
+  "الموجة": [
+   "ar"
+  ],
+  "طور اللانهائي": [
+   "ar"
+  ],
+  "سقطت في هذه الموجة. وأنت؟": [
+   "ar"
+  ],
+  "سقطت": [
+   "ar"
+  ],
+  "سقطت في": [
+   "ar"
+  ],
+  "سقطت في هذه": [
+   "ar"
+  ],
+  "سقطت في هذه الموجة.": [
+   "ar"
+  ],
+  "الموجة. وأنت؟": [
+   "ar"
+  ],
+  "اللحظة": [
+   "ar"
+  ],
+  "اللحظة الأخيرة": [
+   "ar"
+  ],
+  "أعداء": [
+   "ar"
+  ],
+  "الوقت": [
+   "ar"
+  ],
+  "كومبو": [
+   "ar"
+  ],
+  "أسلحة": [
+   "ar"
+  ],
+  "FLIX ARKANA": [
+   "ar"
+  ],
+  "مهرجان": [
+   "ar"
+  ],
+  "الثلج": [
+   "ar"
+  ],
+  "صمدت حتى الموجة 23 في Flix Arkana. هل تتفوق عليّ؟": [
+   "ar"
+  ]
+ },
+ "err": {},
+ "adim": [
+  "ok yeni ar se",
+  "ok donen ar se",
+  "ok eski ar se",
+  "ok donemler ar se",
+  "ok kart ar se",
+  "ok yeni ar max",
+  "ok donen ar max",
+  "ok eski ar max",
+  "ok donemler ar max",
+  "ok kart ar max"
+ ]
+}

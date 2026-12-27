@@ -1,0 +1,108 @@
+ok yeni en se
+ok donen en se
+ok eski en se
+ok donemler en se
+ok kart en se
+ok yeni en max
+ok donen en max
+ok eski en max
+ok donemler en max
+   metin en donem | I survived until wave 23 in Flix Arkana. Can you beat me?
+ok kart en max
+ok yeni fr se
+ok donen fr se
+ok eski fr se
+ok donemler fr se
+ok kart fr se
+ok yeni fr max
+ok donen fr max
+ok eski fr max
+ok donemler fr max
+   metin fr donem | J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ?
+ok kart fr max
+== err 0
+== tr 0
+== cut 18
+   en | genis 7: 🔒 ['01-ilk-se', '02-adimlar-se', '04-uc-adim-se', '06-donem-se', '07-donem-pencere-se', '10-hosgeldin-se', '11-donem-disi-se', '12-eski-oyuncu-se', '13-yaz-se', '13-sonbahar-se', '01-ilk-max', '02-adimlar-max', '04-uc-adim-max', '06-donem-max', '07-donem-pencere-max', '10-hosgeldin-max', '11-donem-disi-max', '12-eski-oyuncu-max', '13-yaz-max', '13-sonbahar-max']
+   en | genis 6: ⭐ Your first steps 0/3 ['01-ilk-se', '02-adimlar-se', '01-ilk-max', '02-adimlar-max']
+   en | genis 6: ⭐ Your first steps 3/3 ['04-uc-adim-se', '04-uc-adim-max']
+   en | genis 6: ❄️ Snow days until February 15 ['06-donem-se', '07-donem-pencere-se', '06-donem-max', '07-donem-pencere-max']
+   en | genis 7: 🛒 Shop ['11-donem-disi-se']
+   en | genis 6: 🌸 Blossom days until May 10 ['12-eski-oyuncu-se', '12-eski-oyuncu-max']
+   en | genis 6: 🫧 Sea days until August 10 ['13-yaz-se', '13-yaz-max']
+   en | genis 6: 🏮 Lantern days until November 5 ['13-sonbahar-se', '13-sonbahar-max']
+   en | genis 8: 🛒 Shop ['11-donem-disi-max']
+   fr | genis 7: 🔒 ['01-ilk-se', '02-adimlar-se', '04-uc-adim-se', '06-donem-se', '07-donem-pencere-se', '10-hosgeldin-se', '11-donem-disi-se', '12-eski-oyuncu-se', '13-yaz-se', '13-sonbahar-se', '01-ilk-max', '02-adimlar-max', '04-uc-adim-max', '06-donem-max', '07-donem-pencere-max', '10-hosgeldin-max', '11-donem-disi-max', '12-eski-oyuncu-max', '13-yaz-max', '13-sonbahar-max']
+   fr | genis 6: ⭐ Tes premiers pas 0/3 ['01-ilk-se', '02-adimlar-se', '01-ilk-max', '02-adimlar-max']
+   fr | genis 6: ⭐ Tes premiers pas 3/3 ['04-uc-adim-se', '04-uc-adim-max']
+   fr | genis 6: ❄️ Fête de la neige jusqu'au 15 février ['06-donem-se', '07-donem-pencere-se', '06-donem-max', '07-donem-pencere-max']
+   fr | genis 9: 🛒 Boutique ['11-donem-disi-se']
+   fr | genis 6: 🌸 Fête des fleurs jusqu'au 10 mai ['12-eski-oyuncu-se', '12-eski-oyuncu-max']
+   fr | genis 6: 🫧 Fête de la mer jusqu'au 10 août ['13-yaz-se', '13-yaz-max']
+   fr | genis 6: 🏮 Fête des lanternes jusqu'au 5 novembre ['13-sonbahar-se', '13-sonbahar-max']
+   fr | genis 8: 🛒 Boutique ['11-donem-disi-max']
+== miss 64
+   FLIX enfr
+   Kick it, Flick it, Flix it! enfr
+   Flix Arkana enfr
+   Flix enfr
+   FLIX TOYS enfr
+   presents enfr
+   II enfr
+   IT! enfr
+   ARKANA enfr
+   KICK enfr
+   FLICK enfr
+   🔥 FLIX enfr
+   SATIN AL enfr
+   Onayla enfr
+   💰 Paketlere bak enfr
+   🎬 2K · 60 fps en
+   REKLAM enfr
+   BAM! en
+   x14 enfr
+   POW! enfr
+   x57 enfr
+   WAVE en
+   Endless mode en
+   ENDLESS MODE en
+   I fell on this wave. And you? en
+   I en
+   I FELL en
+   I FELL ON en
+   I FELL ON THIS en
+   I FELL ON THIS WAVE. en
+   I FELL ON THIS WAVE. AND en
+   I FELL ON THIS WAVE. AND YOU? en
+   YOU? en
+   LAST en
+   LAST MOMENT en
+   ENEMIES en
+   TIME en
+   COMBO enfr
+   WEAPONS en
+   FLIX ARKANA enfr
+   Snow en
+   days en
+   I survived until wave 23 in Flix Arkana. Can you beat me? en
+   VAGUE fr
+   Mode Infini fr
+   MODE INFINI fr
+   Je suis tombé à cette vague. Et toi ? fr
+   JE fr
+   JE SUIS fr
+   JE SUIS TOMBÉ fr
+   JE SUIS TOMBÉ À fr
+   JE SUIS TOMBÉ À CETTE fr
+   JE SUIS TOMBÉ À CETTE VAGUE. fr
+   VAGUE. ET fr
+   VAGUE. ET TOI fr
+   VAGUE. ET TOI ? fr
+   DERNIER fr
+   DERNIER INSTANT fr
+   ENNEMIS fr
+   TEMPS fr
+   ARMES fr
+   Fête de la fr
+   neige fr
+   J'ai tenu jusqu'à la vague 23 dans Flix Arkana. Tu peux faire mieux ? fr
